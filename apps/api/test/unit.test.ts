@@ -5,6 +5,7 @@ import { assessContact, inspectDomain, normalizedAddress, patternAddress } from 
 import { readConfig } from '../src/config.ts'
 import { makeMail, mailStatus } from '../src/mail.ts'
 import { resendTransport } from '../src/resend.ts'
+import { emailjsTransport } from '../src/emailjs.ts'
 import { normalise, scoreFounder } from '../src/matching.ts'
 import { profileInput, sendInput } from '../src/validation.ts'
 
@@ -226,6 +227,63 @@ test('Resend distinguishes accepted mail, confirmation, rejection and ambiguous 
   assert.equal((await lookup('bounced')).status, 'FAILED')
   assert.equal((await lookup('new_provider_status')).status, 'UNKNOWN')
   await assert.rejects(resendTransport('fixture', async () => new Response('', { status: 403 })).lookup(id), { code: 'DELIVERY_STATUS_UNAVAILABLE' })
+})
+
+test('EmailJS sends with the private key over HTTPS and distinguishes accepted, rejected and ambiguous outcomes', async () => {
+  let lastRequest: { url: string; body: Record<string, unknown> } | undefined
+  const fetcher = (async (url, init) => {
+    lastRequest = { url: String(url), body: JSON.parse(String(init?.body)) }
+    return new Response('OK', { status: 200 })
+  }) as typeof fetch
+  const ok = emailjsTransport('service_123', 'public-key', 'private-key', fetcher)
+  const result = await ok.transmit('template_abc', 'candidate@example.test', { subject: 'Hi', message: 'Body' }, 'test/1')
+  assert.deepEqual(result, { status: 'ACCEPTED' })
+  assert.equal(lastRequest?.url, 'https://api.emailjs.com/api/v1.0/email/send')
+  assert.deepEqual(lastRequest?.body, {
+    service_id: 'service_123', template_id: 'template_abc', user_id: 'public-key', accessToken: 'private-key',
+    template_params: { to_email: 'candidate@example.test', subject: 'Hi', message: 'Body' },
+  })
+
+  const rejected = emailjsTransport('service_123', 'public-key', 'private-key', async () => new Response('The recipients address is corrupted', { status: 422 }))
+  assert.deepEqual(await rejected.transmit('template_abc', 'bad', {}, 'test/2'), { status: 'FAILED', errorCode: 'EMAILJS_REJECTED' })
+
+  const unauthorised = emailjsTransport('service_123', 'public-key', 'private-key', async () => new Response('', { status: 401 }))
+  assert.deepEqual(await unauthorised.transmit('template_abc', 'candidate@example.test', {}, 'test/3'), { status: 'FAILED', errorCode: 'EMAILJS_CONFIGURATION' })
+
+  const ambiguous = emailjsTransport('service_123', 'public-key', 'private-key', async () => new Response('', { status: 503 }))
+  assert.deepEqual(await ambiguous.transmit('template_abc', 'candidate@example.test', {}, 'test/4'), { status: 'UNKNOWN', errorCode: 'EMAILJS_UNCONFIRMED' })
+
+  const unconfigured = emailjsTransport(undefined, 'public-key', 'private-key', fetcher)
+  assert.deepEqual(await unconfigured.transmit('template_abc', 'candidate@example.test', {}, 'test/5'), { status: 'FAILED', errorCode: 'EMAILJS_CONFIGURATION' })
+})
+
+test('EmailJS mode routes verification codes and self-tests to the correct template and requires both template IDs', async () => {
+  const db = {
+    contactResearch: { findFirst: async () => null }, company: { findFirst: async () => null },
+  } as unknown as Parameters<typeof makeMail>[0]
+  const baseEnv = {
+    ...environment, EMAIL_PROVIDER: 'emailjs', TEST_EMAIL_ALLOWLIST: 'candidate@example.test',
+    EMAILJS_SERVICE_ID: 'service_123', EMAILJS_PUBLIC_KEY: 'public-key', EMAILJS_PRIVATE_KEY: 'private-key',
+  }
+  const missingTemplates = makeMail(db, readConfig(baseEnv))
+  assert.match(missingTemplates.authIssue || '', /authentication template/)
+  assert.match(missingTemplates.testIssue || '', /self-test template/)
+
+  const calls: Array<{ url: string; body: Record<string, unknown> }> = []
+  const fetcher = (async (url, init) => {
+    calls.push({ url: String(url), body: JSON.parse(String(init?.body)) })
+    return new Response('OK', { status: 200 })
+  }) as typeof fetch
+  const mail = makeMail(db, readConfig({
+    ...baseEnv, EMAILJS_AUTH_TEMPLATE_ID: 'template_auth', EMAILJS_SELF_TEST_TEMPLATE_ID: 'template_test',
+  }), fetcher)
+
+  const applicant = 'candidate@example.test'
+  assert.equal((await mail.verificationCode(applicant, '123456', 'nonce')).status, 'ACCEPTED')
+  assert.equal(calls[0].body.template_id, 'template_auth')
+
+  assert.equal((await mail.sendTest(applicant, { subject: 'Draft', body: 'Body' }, 'attempt-1')).status, 'ACCEPTED')
+  assert.equal(calls[1].body.template_id, 'template_test')
 })
 
 test('reads a text PDF with PDF.js and extracts candidate skill facts', async () => {

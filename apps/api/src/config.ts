@@ -8,7 +8,7 @@ const origin = z.string().url().refine((value) => {
   return parsed.origin === value && ['http:', 'https:'].includes(parsed.protocol)
 }, 'Use an exact HTTP or HTTPS origin without a trailing slash')
 const mode = z.enum(['disabled', 'capture', 'smtp']).default('disabled')
-const provider = z.enum(['disabled', 'mailpit', 'resend'])
+const provider = z.enum(['disabled', 'mailpit', 'resend', 'emailjs'])
 const emailList = z.string().transform((value) => value.split(',').map((item) => item.trim()).filter(Boolean)).pipe(z.array(emailAddress))
 
 const schema = z.object({
@@ -29,6 +29,11 @@ const schema = z.object({
   EMAIL_FROM: optional(z.string().trim().min(1).max(200)),
   RESEND_API_KEY: optional(z.string().min(1)),
   RESEND_STATUS_API_KEY: optional(z.string().min(1)),
+  EMAILJS_SERVICE_ID: optional(z.string().min(1)),
+  EMAILJS_PUBLIC_KEY: optional(z.string().min(1)),
+  EMAILJS_PRIVATE_KEY: optional(z.string().min(1)),
+  EMAILJS_AUTH_TEMPLATE_ID: optional(z.string().min(1)),
+  EMAILJS_SELF_TEST_TEMPLATE_ID: optional(z.string().min(1)),
   TEST_EMAIL_ALLOWLIST: emailList.prefault(''),
   MAILPIT_INBOX_URL: origin.refine((value) => ['127.0.0.1', 'localhost', '[::1]'].includes(new URL(value).hostname),
     'Use a loopback Mailpit inbox URL').default('http://127.0.0.1:8025'),

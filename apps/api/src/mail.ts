@@ -4,9 +4,10 @@ import type { PrismaClient } from '@prisma/client'
 import { emailAddress, type Config } from './config.ts'
 import { forbidden, HttpError } from './http.ts'
 import { resendTransport, type TransportResult } from './resend.ts'
+import { emailjsTransport } from './emailjs.ts'
 
 type TestMessage = { subject: string; body: string }
-type Mode = 'disabled' | 'capture' | 'smtp' | 'resend'
+type Mode = 'disabled' | 'capture' | 'smtp' | 'resend' | 'emailjs'
 const modeFor = (provider: Config['EMAIL_PROVIDER'], fallback: Mode): Mode => provider === 'mailpit' ? 'capture' : provider ?? fallback
 const configurationError = (message: string) => new HttpError(503, 'EMAIL_CONFIGURATION', message)
 
@@ -32,6 +33,7 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
   const resend = resendTransport(config.RESEND_API_KEY, request)
   const statusKey = config.RESEND_STATUS_API_KEY ?? config.RESEND_API_KEY
   const resendStatus = resendTransport(statusKey, request)
+  const emailjs = emailjsTransport(config.EMAILJS_SERVICE_ID, config.EMAILJS_PUBLIC_KEY, config.EMAILJS_PRIVATE_KEY, request)
 
   function configurationIssue(mode: Mode, purpose: 'test' | 'account') {
     if (mode === 'disabled') return 'Email delivery is disabled on this deployment.'
@@ -47,6 +49,11 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
     if (mode === 'resend' && (!config.RESEND_API_KEY || !from || /[\x00-\x1f\x7f]/.test(from) || !emailAddress.safeParse(sender).success)) {
       return 'Resend needs a backend API key and an authorised sender.'
     }
+    if (mode === 'emailjs' && (!config.EMAILJS_SERVICE_ID || !config.EMAILJS_PUBLIC_KEY || !config.EMAILJS_PRIVATE_KEY)) {
+      return 'EmailJS needs a service ID, public key, and private key.'
+    }
+    if (mode === 'emailjs' && purpose === 'account' && !config.EMAILJS_AUTH_TEMPLATE_ID) return 'EmailJS needs an authentication template ID.'
+    if (mode === 'emailjs' && purpose === 'test' && !config.EMAILJS_SELF_TEST_TEMPLATE_ID) return 'EmailJS needs a self-test template ID.'
     if (purpose === 'account' && mode !== 'capture' && !publicSignup && !accountAllowlist.size) {
       return resendTestSender ? 'The Resend test sender needs the Resend account address in the account allowlist.' :
         'Account email needs an authorised address allowlist or a verified Resend sending domain configured for public signup.'
@@ -81,8 +88,14 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
   }
 
   // One validated destination controls both the visible header and the SMTP envelope.
-  async function transmit(mode: Exclude<Mode, 'disabled'>, to: string, subject: string, text: string, id: string): Promise<TransportResult> {
+  async function transmit(
+    mode: Exclude<Mode, 'disabled'>, purpose: 'test' | 'account', to: string, subject: string, text: string, id: string,
+  ): Promise<TransportResult> {
     if (mode === 'resend') return resend.transmit(from!, to, subject, text, id)
+    if (mode === 'emailjs') {
+      const templateId = purpose === 'account' ? config.EMAILJS_AUTH_TEMPLATE_ID : config.EMAILJS_SELF_TEST_TEMPLATE_ID
+      return emailjs.transmit(templateId, to, { subject, message: text }, id)
+    }
     try {
       const info = await transporter.sendMail({
         from: { name: 'optrix.', address: config.SMTP_FROM },
@@ -149,7 +162,7 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
     async sendTest(to: string, message: TestMessage, id: string): Promise<TransportResult> {
       const mode = ready(testMode, 'test')
       const recipient = await enforceRecipient(to)
-      return transmit(mode, recipient, `[optrix. self-test] ${message.subject}`,
+      return transmit(mode, 'test', recipient, `[optrix. self-test] ${message.subject}`,
         `This is a self-test from optrix. The founder has not been contacted.\n\n${message.body}`, `test/${id}`)
     },
     async checkDelivery(id: string) {
@@ -159,7 +172,7 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
     async verificationCode(to: string, code: string, nonce: string) {
       const mode = accountReady()
       const recipient = await enforceRecipient(to)
-      return transmit(mode, recipient, 'optrix. | Your verification code',
+      return transmit(mode, 'account', recipient, 'optrix. | Your verification code',
         `Your verification code is ${code}.\n\nIt expires in 10 minutes. If you did not create an account, ignore this email.`, `verify/${nonce}`)
     },
     async accountLink(to: string, kind: 'VERIFY' | 'RESET', token: string) {
@@ -169,7 +182,7 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
       const url = new URL(kind === 'VERIFY' ? '/verify' : '/reset', config.APP_ORIGIN)
       url.hash = new URLSearchParams({ token }).toString()
       const requestId = createHash('sha256').update(token).digest('hex')
-      return transmit(mode, recipient, `optrix. | ${action}`, `${action} using this one-time link:\n\n${url}\n\nIf you did not request this link, you can ignore this message.`, `account/${requestId}`)
+      return transmit(mode, 'account', recipient, `optrix. | ${action}`, `${action} using this one-time link:\n\n${url}\n\nIf you did not request this link, you can ignore this message.`, `account/${requestId}`)
     },
   }
 }
