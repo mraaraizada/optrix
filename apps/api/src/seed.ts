@@ -89,7 +89,7 @@ if (process.argv.includes('--audit')) {
       for (const record of records) await importCurated(tx, record)
       if (pack) await importPack(tx, pack)
       if (followUp) await applyDiscovery(tx, followUp)
-    }, { timeout: 60_000 })
+    }, { timeout: 180_000, maxWait: 30_000 })
     const [companies, founders, evidenceRecords, contacts, sharedAddresses, individualAddresses, reviewRecords] = await Promise.all([
       db.company.count(), db.founder.count(), db.source.count(), db.contactResearch.count(),
       db.contactResearch.count({ where: { origin: 'PUBLISHED_ROLE' } }),
