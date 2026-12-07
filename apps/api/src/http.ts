@@ -43,7 +43,8 @@ export function errorHandler(error: unknown, req: Request, res: Response, next: 
   }
   const status = known.status === 413 ? 413 : known.status === 400 ? 400 : 500
   if (status === 500) {
-    console.error(JSON.stringify({ event: 'request_error', requestId: res.locals.requestId, method: req.method, category: known.code || known.name || 'unknown' }))
+    const detail = error instanceof Error ? error.message : String(error)
+    console.error(JSON.stringify({ event: 'request_error', requestId: res.locals.requestId, method: req.method, path: req.path, category: known.code || known.name || 'unknown', detail }))
   }
   res.status(status).json({ error: {
     code: status === 500 ? 'INTERNAL' : 'VALIDATION',
