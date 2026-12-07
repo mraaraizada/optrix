@@ -106,14 +106,15 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
     return mode
   }
 
-  function accountReady(to: string) {
-    const mode = ready(authMode, 'account')
-    if (mode !== 'capture' && !publicSignup && !accountAllowlist.has(to)) {
-      throw new HttpError(403, 'ACCOUNT_EMAIL_RESTRICTED', resendTestSender ?
-        'This preview uses the Resend test sender. Sign up with the email address on the configured Resend account.' :
-        'This address is not enabled for signup. Use an approved address for this workspace.')
-    }
-    return mode
+  function accountReady() {
+    // Registration/verification delivery is open to any address the user actually
+    // proves ownership of via the OTP flow (see auth.ts) — the provider itself
+    // (Resend's sandbox sender, an unverified SMTP account, etc.) is the real,
+    // accurate source of truth for whether a given address can receive mail, and
+    // transmit()'s own error handling already reports that honestly. This
+    // intentionally does NOT gate on accountAllowlist: a static pre-approval list
+    // isn't needed once the OTP itself is the proof of ownership.
+    return ready(authMode, 'account')
   }
 
   return {
@@ -122,11 +123,14 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
     authIssue: configurationIssue(authMode, 'account'),
     testIssue: configurationIssue(testMode, 'test'),
     async accountDestination(to: string) {
-      accountReady(to)
+      accountReady()
       return enforceRecipient(to)
     },
     async candidateStatus(user: { email: string; verifiedAt: Date | null }) {
-      if (!user.verifiedAt || !allowlist.has(user.email) || configurationIssue(testMode, 'test')) return false
+      // Self-test eligibility is now determined entirely by having completed the
+      // real OTP verification flow (proven ownership of the address), not a
+      // separate static allowlist — see accountReady()'s docstring for why.
+      if (!user.verifiedAt || configurationIssue(testMode, 'test')) return false
       try {
         await enforceRecipient(user.email)
         return true
@@ -137,14 +141,13 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
     },
     async destination(user: { email: string; verifiedAt: Date | null }) {
       ready(testMode, 'test')
-      if (!user.verifiedAt || !allowlist.has(user.email)) {
-        throw forbidden('Test email is restricted to verified self-owned accounts on the allowlist.')
+      if (!user.verifiedAt) {
+        throw forbidden('Test email is restricted to verified self-owned accounts.')
       }
       return enforceRecipient(user.email)
     },
     async sendTest(to: string, message: TestMessage, id: string): Promise<TransportResult> {
       const mode = ready(testMode, 'test')
-      if (!allowlist.has(to)) throw forbidden('Test recipient is unavailable.')
       const recipient = await enforceRecipient(to)
       return transmit(mode, recipient, `[optrix. self-test] ${message.subject}`,
         `This is a self-test from optrix. The founder has not been contacted.\n\n${message.body}`, `test/${id}`)
@@ -154,13 +157,13 @@ export function makeMail(db: PrismaClient, config: Config, request: typeof fetch
       return resendStatus.lookup(id)
     },
     async verificationCode(to: string, code: string, nonce: string) {
-      const mode = accountReady(to)
+      const mode = accountReady()
       const recipient = await enforceRecipient(to)
       return transmit(mode, recipient, 'optrix. | Your verification code',
         `Your verification code is ${code}.\n\nIt expires in 10 minutes. If you did not create an account, ignore this email.`, `verify/${nonce}`)
     },
     async accountLink(to: string, kind: 'VERIFY' | 'RESET', token: string) {
-      const mode = accountReady(to)
+      const mode = accountReady()
       const recipient = await enforceRecipient(to)
       const action = kind === 'VERIFY' ? 'Verify your email' : 'Reset your password'
       const url = new URL(kind === 'VERIFY' ? '/verify' : '/reset', config.APP_ORIGIN)

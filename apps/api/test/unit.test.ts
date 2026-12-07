@@ -176,32 +176,39 @@ test('leaves ambiguous delivery outcomes unknown and hard SMTP rejection failed'
   assert.match(mixedCapture.testIssue || '', /only use local test delivery/)
 })
 
-test('a verified Resend sender can open signup without opening self-test delivery', async () => {
-  const db = {
+test('registration email is open to any address that proves ownership via OTP, while a tracked founder address is always blocked', async () => {
+  const openDb = {
     contactResearch: { findFirst: async () => null }, company: { findFirst: async () => null },
   } as unknown as Parameters<typeof makeMail>[0]
   const env = { ...environment, EMAIL_PROVIDER: 'resend', RESEND_API_KEY: 'fixture-key', EMAIL_FROM: 'hello@app.example.test',
     TEST_EMAIL_ALLOWLIST: 'operator@example.test' }
   const applicant = 'candidate@example.test'
-  const restricted = makeMail(db, readConfig(env))
-  await assert.rejects(restricted.accountDestination(applicant), { code: 'ACCOUNT_EMAIL_RESTRICTED' })
-  const separate = makeMail(db, readConfig({ ...env, AUTH_EMAIL_ALLOWLIST: applicant }))
-  assert.equal(await separate.accountDestination(applicant), applicant)
-  await assert.rejects(separate.accountDestination('operator@example.test'), { code: 'ACCOUNT_EMAIL_RESTRICTED' })
+
+  // No TEST_EMAIL_ALLOWLIST / AUTH_EMAIL_ALLOWLIST membership is required anymore
+  // to receive the registration OTP — see mail.ts's accountReady() docstring.
   let recipient
   const fetcher = (async (_url, request) => {
     recipient = JSON.parse(String(request?.body)).to
     return Response.json({ id: '359ea593-bee4-4af9-b13f-e9c2a0346790' })
   }) as typeof fetch
-  const open = makeMail(db, readConfig({ ...env, AUTH_EMAIL_ALLOWLIST: '' }), fetcher)
+  const open = makeMail(openDb, readConfig(env), fetcher)
   assert.equal(await open.accountDestination(applicant), applicant)
   assert.equal((await open.verificationCode(applicant, '654321', 'fixture-code')).status, 'ACCEPTED')
   assert.deepEqual(recipient, [applicant])
-  await assert.rejects(open.destination({ email: applicant, verifiedAt: new Date() }), { status: 403 })
-  const sandbox = makeMail(db, readConfig({ ...env, EMAIL_FROM: 'optrix. <onboarding@resend.dev>' }))
-  await assert.rejects(sandbox.accountDestination(applicant), /Resend test sender/)
-  const openSandbox = makeMail(db, readConfig({ ...env, EMAIL_FROM: 'onboarding@resend.dev', AUTH_EMAIL_ALLOWLIST: '' }))
-  assert.match(openSandbox.authIssue || '', /Resend test sender/)
+
+  // Self-test delivery is gated purely on having completed that real OTP
+  // verification (verifiedAt set) — no separate allowlist membership needed.
+  assert.equal(await open.destination({ email: applicant, verifiedAt: new Date() }), applicant)
+  await assert.rejects(open.destination({ email: applicant, verifiedAt: null }), { status: 403 })
+
+  // A tracked founder/company address must still be rejected regardless of any
+  // of the above — this is the one restriction that is never relaxed.
+  const foundersDb = {
+    contactResearch: { findFirst: async () => ({ id: 'tracked' }) }, company: { findFirst: async () => null },
+  } as unknown as Parameters<typeof makeMail>[0]
+  const withFounder = makeMail(foundersDb, readConfig(env), fetcher)
+  await assert.rejects(withFounder.accountDestination(applicant), { status: 403 })
+  await assert.rejects(withFounder.destination({ email: applicant, verifiedAt: new Date() }), { status: 403 })
 })
 
 test('Resend distinguishes accepted mail, confirmation, rejection and ambiguous errors', async () => {
