@@ -103,7 +103,7 @@ The seed imports the v3 directory and supplemental research. You can rerun it to
 
 Matching gives 35% of the score to technical relevance, 25% to target-role alignment, 25% to industry interest, and 15% to reviewed shared background. A shared education or employment match requires confirmed candidate details and supporting founder evidence. [Matching methodology](docs/PROOFR_METHODOLOGY.md#matching-and-personalisation)
 
-The application reserves email delivery for self-tests. The API selects the signed-in user's verified address from the configured allowlist and binds approval to the exact saved revision. Editing the draft clears its approval. The activity history distinguishes local capture, provider acceptance, and confirmed delivery. [Draft and email API](docs/API.md#draft-and-outreach-endpoints)
+The application reserves email delivery for self-tests. The API selects the signed-in user's verified address from the configured allowlist and binds approval to the exact saved revision. Editing the draft clears its approval. The activity history distinguishes local capture, provider acceptance, and confirmed delivery.
 
 ## Project structure
 
@@ -145,7 +145,7 @@ flowchart LR
 | `POST /api/drafts/:id/test` | Send or retrieve a reserved self-test |
 | `GET /api/outreach/events` | Review draft and delivery activity |
 
-Founder search, drafts, and outreach history require authentication. [Full API reference](docs/API.md)
+Founder search, drafts, and outreach history require authentication.
 
 ## Environment variables
 
@@ -172,7 +172,7 @@ npm run audit:data
 npm run build
 ```
 
-Run PostgreSQL integration and browser tests against separate databases with fictional fixtures. The browser suite covers the signup-to-self-test workflow and responsive layouts. [Test setup and verification status](docs/TESTING.md)
+Run PostgreSQL integration and browser tests against separate databases with fictional fixtures. The browser suite covers the signup-to-self-test workflow and responsive layouts.
 
 ## Deployment
 
@@ -180,22 +180,15 @@ Run PostgreSQL integration and browser tests against separate databases with fic
 - **Vercel.** Import the repository root with the Vite preset. Use the configured `/api` rewrite and set it to the actual Render API hostname.
 - **Hosted email.** Configure Resend and the authorised addresses on the backend when hosted verification and self-tests are needed.
 
-See the [deployment guide](docs/DEPLOYMENT.md) for environment settings, provider configuration, and smoke checks.
-
 ## Known limitations
 
 - The directory represents a curated sample of Indian startups. Historical publications and unresolved founder details remain labelled with their evidence status.
 - Résumé extraction supports text-based PDFs. Scanned résumés require manual entry.
 - The local reviewer workflow captures test messages in Mailpit. Hosted verification and self-tests require an authorised email provider.
 
-Use the local setup to evaluate this submission. A verified public application URL and the Google Docs methodology sharing link are pending. [Submission checklist](docs/SUBMISSION.md)
-
 ## Documentation
 
 | Guide | What it covers |
 | --- | --- |
-| [Product requirements](docs/PRODUCT.md) | Candidate journey and project scope |
-| [API reference](docs/API.md) | Routes, payloads, and errors |
-| [Database guide](docs/DATABASE.md) | Schema, ownership, and migrations |
 | [Data and contact research](docs/DATA.md) | Sources, contact classifications, and costs |
 | [Proofr methodology](docs/PROOFR_METHODOLOGY.md) | Research, design decisions, and limitations |
