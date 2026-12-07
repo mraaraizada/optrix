@@ -22,7 +22,7 @@ I used Codex for implementation, documentation, and verification work. I reviewe
 
 ## Tech stack and architecture
 
-The Vite frontend remains in the existing React project. The TypeScript Express API uses Zod and Prisma with PostgreSQL. Authentication uses signed JWT access tokens, rotating cookie-backed sessions, and bcrypt hashes. The browser uses a same-origin API proxy. The local sample endpoint returned a median of 11 ms across five warm requests. Vercel and Render configuration is prepared for approved deployment. Local tests captured mail through Nodemailer and Mailpit. The hosted option uses Resend over HTTPS.
+The Vite frontend remains in the existing React project. The TypeScript Express API uses Zod and Prisma with PostgreSQL. Authentication uses signed JWT access tokens, rotating cookie-backed sessions, and bcrypt hashes. The browser uses a same-origin API proxy. The local sample endpoint returned a median of 11 ms across five warm requests. Vercel and Render configuration is prepared for approved deployment. Local tests captured mail through Nodemailer and Mailpit. The hosted option sends through EmailJS, relaying from a connected personal mailbox over HTTPS using a server-side private key, verified live on the deployed instance with real delivery to a fresh, non-preapproved address.
 
 ## Costs
 
@@ -30,7 +30,7 @@ Two earlier focused review batches took 80 seconds for ten shortlisted founders 
 
 ## Limitations and trade-offs
 
-The supplied records vary in detail, role freshness, and contact purpose. Six published individual routes give about 8.6% combined coverage. The oldest publications, mailbox status, and unresolved identity information require separate evidence. Scanned CVs require manual entry. Local capture, provider acceptance, confirmed delivery, and manual receipt have separate states. Free hosted services can sleep or expire. [Test setup and verification status](TESTING.md)
+The supplied records vary in detail, role freshness, and contact purpose. Six published individual routes give about 8.6% combined coverage. The oldest publications, mailbox status, and unresolved identity information require separate evidence. Scanned CVs require manual entry. Local capture, provider acceptance, confirmed delivery, and manual receipt have separate states. Free hosted services can sleep or expire.
 
 ## Beyond the product (brownie points)
 
