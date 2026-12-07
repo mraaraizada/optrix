@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-06",
+  "matchReviews": [
+    { "factId": "S015-F01-fact-01", "value": "Flipkart", "url": "https://udaan.com/about-us" },
+    { "factId": "S015-F01-fact-02", "value": "IIT Kharagpur", "url": "https://udaan.com/about-us" },
+    { "factId": "S015-F02-fact-01", "value": "Flipkart", "url": "https://udaan.com/about-us" },
+    { "factId": "S015-F02-fact-02", "value": "IIT Delhi", "url": "https://udaan.com/about-us" },
+    { "factId": "S015-F03-fact-01", "value": "Flipkart", "url": "https://udaan.com/about-us" }
+  ],
+  "queueReviews": [
+    { "founder": "S004-F01", "url": "https://www.appsmith.com/careers", "method": "contact_freshness_review", "outcome": "The official careers page gives an application route and lists Abhishek Nayak as a co-founder. It did not reconfirm the 2024 individual recruiting address." },
+    { "founder": "S004-F02", "url": "https://www.appsmith.com/careers", "method": "contact_freshness_review", "outcome": "The official careers page did not reconfirm the individual address published in 2019." },
+    { "founder": "S021-F03", "url": "https://superkalam.com/", "method": "company_team_page", "outcome": "The official team page lists Lakshay Nagpal and identifies him as a BITS alumnus. It yielded no individual professional email." },
+    { "founder": "S021-F03", "url": "https://www.ycombinator.com/companies/superkalam/jobs", "method": "startup_directory", "outcome": "The company recruiting listing provides a shared hiring route. It yielded no individual professional email for Lakshay Nagpal." },
+    { "founder": "S017-F01", "url": "https://www.iitk.ac.in/dora/profile/Mr-Harsh-Pokharna", "method": "identity_conflict_review", "outcome": "IIT Kanpur lists Gaurav Kumar in the founder's earlier venture. Its entrepreneurship directory uses Gaurav Kunwar for OkCredit. Keep the supplied identity and withhold disputed background claims." },
+    { "founder": "S017-F01", "url": "https://www.ecelliitk.org/iitk-startups/index.html", "method": "identity_conflict_review", "outcome": "The IIT Kanpur entrepreneurship directory uses Gaurav Kunwar for OkCredit. This does not establish a verified alias or resolve the conflicting identity records." }
+  ]
+}

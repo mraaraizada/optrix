@@ -1,0 +1,552 @@
+[
+  {
+    "domain": "razorpay.com",
+    "name": "Razorpay",
+    "description": "Razorpay provides payments and financial infrastructure for businesses, including online payment acceptance and payouts.",
+    "sector": "Fintech",
+    "location": "Bengaluru",
+    "indiaBasis": "Y Combinator lists Razorpay as active in Bengaluru, India.",
+    "inclusionReason": "Explore software work around payments, merchant tooling, and financial infrastructure.",
+    "skills": [
+      "api",
+      "payments",
+      "infrastructure"
+    ],
+    "roleTags": [
+      "backend",
+      "frontend",
+      "full stack",
+      "product"
+    ],
+    "domains": [
+      "payments",
+      "fintech",
+      "banking"
+    ],
+    "sources": [
+      {
+        "factKey": "product",
+        "factValue": "Razorpay provides payments and financial infrastructure for businesses, including online payment acceptance and payouts.",
+        "url": "https://www.ycombinator.com/companies/razorpay",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "factKey": "india",
+        "factValue": "Y Combinator lists Razorpay as active in Bengaluru, India.",
+        "url": "https://www.ycombinator.com/companies/razorpay",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "founders": [
+      {
+        "name": "Harshil Mathur",
+        "role": "Co-founder and CEO",
+        "background": "Harshil Mathur co-founded Razorpay with Shashank Kumar to simplify how businesses in India accept online payments.",
+        "sharedKeys": [],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Harshil Mathur is listed as co-founder and ceo.",
+            "url": "https://www.ycombinator.com/companies/razorpay",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "background",
+            "factValue": "Harshil Mathur co-founded Razorpay with Shashank Kumar to simplify how businesses in India accept online payments.",
+            "url": "https://www.ycombinator.com/companies/razorpay",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": null,
+          "origin": "UNAVAILABLE",
+          "syntaxStatus": "not_applicable",
+          "domainStatus": "unchecked",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-05"
+        }
+      },
+      {
+        "name": "Shashank Kumar",
+        "role": "Co-founder",
+        "background": "Shashank Kumar worked with Harshil Mathur on Razorpay’s early payments product.",
+        "sharedKeys": [],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Shashank Kumar is listed as co-founder.",
+            "url": "https://www.ycombinator.com/companies/razorpay",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "background",
+            "factValue": "Shashank Kumar worked with Harshil Mathur on Razorpay’s early payments product.",
+            "url": "https://www.ycombinator.com/companies/razorpay",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": null,
+          "origin": "UNAVAILABLE",
+          "syntaxStatus": "not_applicable",
+          "domainStatus": "unchecked",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "domain": "clear.in",
+    "name": "Clear",
+    "description": "Clear develops financial software for taxes, invoices, wealth management, and credit.",
+    "sector": "Fintech",
+    "location": "Bengaluru",
+    "indiaBasis": "Y Combinator lists Clear as active in Bengaluru, India.",
+    "inclusionReason": "Explore product work on finance workflows and business software.",
+    "skills": [
+      "saas",
+      "invoicing",
+      "tax"
+    ],
+    "roleTags": [
+      "backend",
+      "frontend",
+      "full stack",
+      "product"
+    ],
+    "domains": [
+      "finance",
+      "fintech",
+      "tax"
+    ],
+    "sources": [
+      {
+        "factKey": "product",
+        "factValue": "Clear develops financial software for taxes, invoices, wealth management, and credit.",
+        "url": "https://www.ycombinator.com/companies/cleartax",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "factKey": "india",
+        "factValue": "Y Combinator lists Clear as active in Bengaluru, India.",
+        "url": "https://www.ycombinator.com/companies/cleartax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "founders": [
+      {
+        "name": "Archit Gupta",
+        "role": "Founder and CEO",
+        "background": "Archit Gupta is listed as a founder and chief executive of Clear by Y Combinator.",
+        "sharedKeys": [],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Archit Gupta is listed as founder and ceo.",
+            "url": "https://www.ycombinator.com/companies/cleartax",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "background",
+            "factValue": "Archit Gupta is listed as a founder and chief executive of Clear by Y Combinator.",
+            "url": "https://www.ycombinator.com/companies/cleartax",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": null,
+          "origin": "UNAVAILABLE",
+          "syntaxStatus": "not_applicable",
+          "domainStatus": "unchecked",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "domain": "browserstack.com",
+    "name": "BrowserStack",
+    "description": "BrowserStack provides cloud-based testing across browsers and mobile devices.",
+    "sector": "Developer tools",
+    "location": "Mumbai",
+    "indiaBasis": "BrowserStack traces its founding to Mumbai and lists a Mumbai team in its current leadership material.",
+    "inclusionReason": "Explore developer tooling, quality engineering, and browser or device infrastructure.",
+    "skills": [
+      "testing",
+      "javascript",
+      "mobile",
+      "infrastructure"
+    ],
+    "roleTags": [
+      "frontend",
+      "mobile",
+      "backend",
+      "full stack",
+      "testing"
+    ],
+    "domains": [
+      "developer tools",
+      "testing",
+      "saas"
+    ],
+    "sources": [
+      {
+        "factKey": "product",
+        "factValue": "BrowserStack provides cloud-based testing across browsers and mobile devices.",
+        "url": "https://www.browserstack.com/company",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "factKey": "india",
+        "factValue": "BrowserStack traces its founding to Mumbai and lists a Mumbai team in its current leadership material.",
+        "url": "https://www.browserstack.com/company/leadership/ritesh-arora",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "founders": [
+      {
+        "name": "Nakul Aggarwal",
+        "role": "Co-founder and CTO",
+        "background": "Nakul Aggarwal studied computer science at the Indian Institute of Technology Bombay.",
+        "sharedKeys": [
+          "Indian Institute of Technology Bombay"
+        ],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Nakul Aggarwal is listed as co-founder and cto.",
+            "url": "https://www.browserstack.com/company/leadership/nakul-aggarwal",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "education",
+            "factValue": "Nakul Aggarwal studied computer science at the Indian Institute of Technology Bombay.",
+            "url": "https://www.browserstack.com/company/leadership/nakul-aggarwal",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "contact",
+            "factValue": "support@browserstack.com is published as a company support inbox.",
+            "url": "https://www.browserstack.com/support/faq/teams-account/billing-amp-subscription/how-can-i-contact-browserstack-support",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": "support@browserstack.com",
+          "origin": "PUBLISHED_ROLE",
+          "syntaxStatus": "valid",
+          "domainStatus": "mx",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-06"
+        }
+      },
+      {
+        "name": "Ritesh Arora",
+        "role": "Co-founder and CEO",
+        "background": "Ritesh Arora holds a bachelor’s degree in computer science from the Indian Institute of Technology Bombay.",
+        "sharedKeys": [
+          "Indian Institute of Technology Bombay"
+        ],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Ritesh Arora is listed as co-founder and ceo.",
+            "url": "https://www.browserstack.com/company/leadership/ritesh-arora",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "education",
+            "factValue": "Ritesh Arora holds a bachelor’s degree in computer science from the Indian Institute of Technology Bombay.",
+            "url": "https://www.browserstack.com/company/leadership/ritesh-arora",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": null,
+          "origin": "UNAVAILABLE",
+          "syntaxStatus": "not_applicable",
+          "domainStatus": "unchecked",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "domain": "pixxel.space",
+    "name": "Pixxel",
+    "description": "Pixxel develops hyperspectral Earth observation and software for working with satellite imagery.",
+    "sector": "Spacetech",
+    "location": "Bengaluru",
+    "indiaBasis": "Pixxel identifies Bengaluru offices and a California office on its contact page.",
+    "inclusionReason": "Explore Earth observation, geospatial analytics, and software for scientific applications.",
+    "skills": [
+      "geospatial",
+      "remote sensing",
+      "data",
+      "ml"
+    ],
+    "roleTags": [
+      "data",
+      "backend",
+      "product"
+    ],
+    "domains": [
+      "spacetech",
+      "earth observation",
+      "geospatial"
+    ],
+    "sources": [
+      {
+        "factKey": "product",
+        "factValue": "Pixxel develops hyperspectral Earth observation and software for working with satellite imagery.",
+        "url": "https://www.pixxel.space/news/pixxel-and-iit-kanpur-partner-to-advance-hyperspectral-research-and-earth-observation-applications",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "factKey": "india",
+        "factValue": "Pixxel identifies Bengaluru offices and a California office on its contact page.",
+        "url": "https://www.pixxel.space/contact",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "founders": [
+      {
+        "name": "Awais Ahmed",
+        "role": "Founder and CEO",
+        "background": "Awais Ahmed leads Pixxel as founder and CEO.",
+        "sharedKeys": [],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Awais Ahmed is listed as founder and ceo.",
+            "url": "https://www.pixxel.space/team",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "background",
+            "factValue": "Awais Ahmed leads Pixxel as founder and CEO.",
+            "url": "https://www.pixxel.space/team",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": null,
+          "origin": "UNAVAILABLE",
+          "syntaxStatus": "not_applicable",
+          "domainStatus": "unchecked",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-05"
+        }
+      },
+      {
+        "name": "Kshitij Khandelwal",
+        "role": "Founder and CTO",
+        "background": "Kshitij Khandelwal leads Pixxel’s technology as founder and CTO.",
+        "sharedKeys": [],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Kshitij Khandelwal is listed as founder and cto.",
+            "url": "https://www.pixxel.space/team",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "background",
+            "factValue": "Kshitij Khandelwal leads Pixxel’s technology as founder and CTO.",
+            "url": "https://www.pixxel.space/team",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": null,
+          "origin": "UNAVAILABLE",
+          "syntaxStatus": "not_applicable",
+          "domainStatus": "unchecked",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "domain": "emergent.sh",
+    "name": "Emergent",
+    "description": "Emergent builds a natural-language application builder with coding agents.",
+    "sector": "AI / Developer tools",
+    "location": "Bengaluru",
+    "indiaBasis": "Y Combinator lists a San Francisco headquarters and published engineering roles in Bangalore.",
+    "inclusionReason": "Explore user interfaces, coding agents, and tooling for building applications.",
+    "skills": [
+      "ai",
+      "ml",
+      "frontend",
+      "data"
+    ],
+    "roleTags": [
+      "frontend",
+      "full stack",
+      "backend",
+      "data",
+      "design"
+    ],
+    "domains": [
+      "ai",
+      "developer tools",
+      "saas"
+    ],
+    "sources": [
+      {
+        "factKey": "product",
+        "factValue": "Emergent builds a natural-language application builder with coding agents.",
+        "url": "https://www.ycombinator.com/companies/emergent",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "factKey": "india",
+        "factValue": "Y Combinator lists a San Francisco headquarters and published engineering roles in Bangalore.",
+        "url": "https://www.ycombinator.com/companies/emergent",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "founders": [
+      {
+        "name": "Mukund Jha",
+        "role": "Co-founder and CEO",
+        "background": "Mukund Jha previously co-founded Dunzo and worked at Google.",
+        "sharedKeys": [
+          "Dunzo",
+          "Google"
+        ],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Mukund Jha is listed as co-founder and ceo.",
+            "url": "https://www.ycombinator.com/companies/emergent",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "employment",
+            "factValue": "Mukund Jha previously co-founded Dunzo and worked at Google.",
+            "url": "https://www.ycombinator.com/companies/emergent",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": null,
+          "origin": "UNAVAILABLE",
+          "syntaxStatus": "not_applicable",
+          "domainStatus": "unchecked",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-05"
+        }
+      },
+      {
+        "name": "Madhav Jha",
+        "role": "Co-founder and CTO",
+        "background": "Madhav Jha completed a PhD in theoretical computer science at Penn State University.",
+        "sharedKeys": [
+          "Penn State University"
+        ],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Madhav Jha is listed as co-founder and cto.",
+            "url": "https://www.ycombinator.com/companies/emergent",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "education",
+            "factValue": "Madhav Jha completed a PhD in theoretical computer science at Penn State University.",
+            "url": "https://www.ycombinator.com/companies/emergent",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": null,
+          "origin": "UNAVAILABLE",
+          "syntaxStatus": "not_applicable",
+          "domainStatus": "unchecked",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-05"
+        }
+      }
+    ]
+  },
+  {
+    "domain": "decentro.tech",
+    "name": "Decentro",
+    "description": "Decentro provides APIs for banking, payments, identity verification, and financial integrations.",
+    "sector": "Fintech",
+    "location": "Bengaluru",
+    "indiaBasis": "Decentro’s public YC material describes the company as an Indian banking and payments API platform with an active Bengaluru listing.",
+    "inclusionReason": "Explore integrations, financial platform engineering, and API design.",
+    "skills": [
+      "api",
+      "banking",
+      "payments"
+    ],
+    "roleTags": [
+      "backend",
+      "full stack",
+      "product"
+    ],
+    "domains": [
+      "fintech",
+      "banking",
+      "payments"
+    ],
+    "sources": [
+      {
+        "factKey": "product",
+        "factValue": "Decentro provides APIs for banking, payments, identity verification, and financial integrations.",
+        "url": "https://www.ycombinator.com/companies/decentro",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "factKey": "india",
+        "factValue": "Decentro’s public YC material describes the company as an Indian banking and payments API platform with an active Bengaluru listing.",
+        "url": "https://www.ycombinator.com/companies/decentro",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "founders": [
+      {
+        "name": "Rohit Taneja",
+        "role": "Founder",
+        "background": "Rohit Taneja is listed as an active founder of Decentro and identifies digital payments as an area of work.",
+        "sharedKeys": [],
+        "sources": [
+          {
+            "factKey": "identity",
+            "factValue": "Rohit Taneja is listed as founder.",
+            "url": "https://www.ycombinator.com/companies/decentro",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "background",
+            "factValue": "Rohit Taneja is listed as an active founder of Decentro and identifies digital payments as an area of work.",
+            "url": "https://www.ycombinator.com/companies/decentro",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "factKey": "contact",
+            "factValue": "support@decentro.tech is published as a company support inbox.",
+            "url": "https://status.decentro.tech/",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "contact": {
+          "address": "support@decentro.tech",
+          "origin": "PUBLISHED_ROLE",
+          "syntaxStatus": "valid",
+          "domainStatus": "mx",
+          "mailboxStatus": "not_verified",
+          "checkedAt": "2026-12-06"
+        }
+      }
+    ]
+  }
+]

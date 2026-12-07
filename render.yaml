@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: optrix-api
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build:api
+    startCommand: npm run db:migrate && npm run start -w apps/api
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.22.2
+      - key: TRUST_PROXY_HOPS
+        value: "1"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: APP_ORIGIN
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: optrix-db
+          property: connectionString
+      - key: EMAIL_PROVIDER
+        value: disabled
+      - key: EMAIL_TEST_MODE
+        value: "true"
+databases:
+  - name: optrix-db
+    databaseName: startupreach
+    postgresMajorVersion: "17"
+    region: singapore
+    plan: free
+    ipAllowList: []

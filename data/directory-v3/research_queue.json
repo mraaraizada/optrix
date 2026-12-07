@@ -1,0 +1,709 @@
+[
+  {
+    "founder_id": "S001-F01",
+    "startup_id": "S001",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S001-F02",
+    "startup_id": "S001",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S002-F01",
+    "startup_id": "S002",
+    "tasks": [
+      "research_background",
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S003-F01",
+    "startup_id": "S003",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S003-F02",
+    "startup_id": "S003",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S004-F01",
+    "startup_id": "S004",
+    "tasks": [
+      "recheck_contact_publication_freshness",
+      "retry_domain_dns",
+      "confirm_current_role"
+    ],
+    "contact_state": "publicly_listed",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S004-F02",
+    "startup_id": "S004",
+    "tasks": [
+      "recheck_contact_publication_freshness",
+      "retry_domain_dns",
+      "confirm_current_role"
+    ],
+    "contact_state": "publicly_listed",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S004-F03",
+    "startup_id": "S004",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S005-F01",
+    "startup_id": "S005",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S006-F01",
+    "startup_id": "S006",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S006-F02",
+    "startup_id": "S006",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S007-F01",
+    "startup_id": "S007",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S007-F02",
+    "startup_id": "S007",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S008-F01",
+    "startup_id": "S008",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S008-F02",
+    "startup_id": "S008",
+    "tasks": [
+      "recheck_contact_publication_freshness",
+      "retry_domain_dns",
+      "confirm_current_role"
+    ],
+    "contact_state": "publicly_listed",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S009-F01",
+    "startup_id": "S009",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S009-F02",
+    "startup_id": "S009",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S010-F01",
+    "startup_id": "S010",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S010-F02",
+    "startup_id": "S010",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S011-F01",
+    "startup_id": "S011",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S011-F02",
+    "startup_id": "S011",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S012-F01",
+    "startup_id": "S012",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S012-F02",
+    "startup_id": "S012",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S013-F01",
+    "startup_id": "S013",
+    "tasks": [
+      "research_background",
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S014-F01",
+    "startup_id": "S014",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S014-F02",
+    "startup_id": "S014",
+    "tasks": [
+      "research_background",
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S015-F01",
+    "startup_id": "S015",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S015-F02",
+    "startup_id": "S015",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S015-F03",
+    "startup_id": "S015",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S016-F01",
+    "startup_id": "S016",
+    "tasks": [
+      "research_background",
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S016-F02",
+    "startup_id": "S016",
+    "tasks": [
+      "research_background",
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S016-F03",
+    "startup_id": "S016",
+    "tasks": [
+      "research_background",
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S017-F01",
+    "startup_id": "S017",
+    "tasks": [
+      "research_background",
+      "research_public_professional_contact",
+      "confirm_current_role",
+      "resolve_identity_conflict"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S017-F02",
+    "startup_id": "S017",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S017-F03",
+    "startup_id": "S017",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S018-F01",
+    "startup_id": "S018",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S019-F01",
+    "startup_id": "S019",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S019-F02",
+    "startup_id": "S019",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S020-F01",
+    "startup_id": "S020",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S020-F02",
+    "startup_id": "S020",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S020-F03",
+    "startup_id": "S020",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S021-F01",
+    "startup_id": "S021",
+    "tasks": [
+      "recheck_contact_publication_freshness",
+      "retry_domain_dns",
+      "confirm_current_role"
+    ],
+    "contact_state": "publicly_listed",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S021-F02",
+    "startup_id": "S021",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S022-F01",
+    "startup_id": "S022",
+    "tasks": [
+      "recheck_contact_publication_freshness",
+      "retry_domain_dns",
+      "confirm_current_role"
+    ],
+    "contact_state": "publicly_listed",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S022-F02",
+    "startup_id": "S022",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S023-F01",
+    "startup_id": "S023",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S024-F01",
+    "startup_id": "S024",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S024-F02",
+    "startup_id": "S024",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S024-F03",
+    "startup_id": "S024",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S025-F01",
+    "startup_id": "S025",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S025-F02",
+    "startup_id": "S025",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S026-F01",
+    "startup_id": "S026",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S027-F01",
+    "startup_id": "S027",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S027-F02",
+    "startup_id": "S027",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S028-F01",
+    "startup_id": "S028",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S028-F02",
+    "startup_id": "S028",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S028-F03",
+    "startup_id": "S028",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S029-F01",
+    "startup_id": "S029",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S029-F02",
+    "startup_id": "S029",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S030-F01",
+    "startup_id": "S030",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S030-F02",
+    "startup_id": "S030",
+    "tasks": [
+      "research_background",
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S030-F03",
+    "startup_id": "S030",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  },
+  {
+    "founder_id": "S021-F03",
+    "startup_id": "S021",
+    "tasks": [
+      "research_public_professional_contact",
+      "confirm_current_role"
+    ],
+    "contact_state": "not_found_in_reviewed_sources",
+    "completed_exhaustive_research": false,
+    "elapsed_seconds": null
+  }
+]

@@ -1,0 +1,418 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AccountTokenKind {
+  VERIFY
+  RESET
+}
+
+enum MailStatus {
+  PENDING
+  CAPTURED
+  ACCEPTED
+  DELIVERED
+  FAILED
+  UNKNOWN
+}
+
+enum ContactOrigin {
+  PUBLISHED_FOUNDER
+  PUBLISHED_ROLE
+  INFERRED
+  UNAVAILABLE
+}
+
+model User {
+  id            String          @id @default(uuid()) @db.Uuid
+  email         String          @unique
+  name          String?
+  passwordHash  String
+  verifiedAt    DateTime?       @db.Timestamptz
+  createdAt     DateTime        @default(now()) @db.Timestamptz
+  profile       Profile?
+  preferences   Preference?
+  sessions      Session[]
+  accountTokens AccountToken[]
+  verification  EmailVerification?
+  saved         SavedFounder[]
+  drafts        Draft[]
+  attempts      SendAttempt[]
+  events        OutreachEvent[]
+}
+
+model Session {
+  id        String         @id @default(uuid()) @db.Uuid
+  userId    String         @db.Uuid
+  expiresAt DateTime       @db.Timestamptz
+  revokedAt DateTime?      @db.Timestamptz
+  createdAt DateTime       @default(now()) @db.Timestamptz
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokens    RefreshToken[]
+
+  @@index([userId, expiresAt])
+  @@index([expiresAt])
+}
+
+model RefreshToken {
+  hash       String    @id @db.Char(64)
+  sessionId  String    @db.Uuid
+  consumedAt DateTime? @db.Timestamptz
+  session    Session   @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId])
+}
+
+model AccountToken {
+  hash       String           @id @db.Char(64)
+  userId     String           @db.Uuid
+  kind       AccountTokenKind
+  expiresAt  DateTime         @db.Timestamptz
+  consumedAt DateTime?        @db.Timestamptz
+  user       User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, kind])
+  @@index([expiresAt])
+}
+
+model EmailVerification {
+  userId        String   @id @db.Uuid
+  nonce         String   @db.Uuid
+  hash          String   @db.Char(64)
+  issuedAt      DateTime @db.Timestamptz
+  expiresAt     DateTime @db.Timestamptz
+  failures      Int      @default(0)
+  windowStart   DateTime @db.Timestamptz
+  issuedCount   Int
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Profile {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String   @unique @db.Uuid
+  displayName String
+  facts       Json
+  preferences Json
+  version     Int      @default(1)
+  confirmedAt DateTime @default(now()) @db.Timestamptz
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Company {
+  id              String    @id @default(uuid()) @db.Uuid
+  domain          String?   @unique
+  externalId      String?   @unique
+  websiteUrl      String?
+  careersUrl      String?
+  stage           String?
+  reviewedAt      DateTime? @db.Timestamptz
+  hiringStatus    String    @default("unknown")
+  technicalBasis  String?
+  name            String
+  description     String
+  sector          String
+  location        String?
+  indiaBasis      String
+  inclusionReason String
+  skills          String[]
+  roleTags        String[]
+  domains         String[]
+  founders        Founder[]
+  sources         Source[]
+  contacts        ContactResearch[]
+
+  @@index([sector, location])
+}
+
+model Founder {
+  id          String            @id @default(uuid()) @db.Uuid
+  externalId  String?           @unique
+  companyId   String            @db.Uuid
+  name        String
+  role        String
+  background  String?
+  profileUrl  String?
+  reviewedAt  DateTime?         @db.Timestamptz
+  roleConfirmed Boolean         @default(false)
+  roleSourceReviewedAt DateTime? @db.Timestamptz
+  backgroundEvidenceStatus String?
+  researchNote String?
+  sharedKeys  String[]
+  company     Company           @relation(fields: [companyId], references: [id])
+  sources     Source[]
+  contacts    ContactResearch[]
+  contactReviews ContactReview[]
+  facts FounderFact[]
+  researchQueue FounderResearchQueue?
+  saved       SavedFounder[]
+  drafts      Draft[]
+  events      OutreachEvent[]
+
+  @@unique([companyId, name])
+  @@unique([id, companyId])
+}
+
+model Source {
+  id          String            @id @default(uuid()) @db.Uuid
+  key         String            @unique
+  companyId   String            @db.Uuid
+  founderId   String?           @db.Uuid
+  url         String
+  factKey     String
+  factValue   String
+  supportedFields String[]      @default([])
+  status      String            @default("source_reported")
+  sourceType  String?
+  evidenceSummary String?
+  publishedAt String?
+  checkedAt   DateTime          @db.Timestamptz
+  company     Company           @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  founder     Founder?          @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  contacts    ContactResearch[]
+  founderFacts FounderFact[]
+
+  @@index([companyId, founderId])
+  @@index([founderId])
+  @@unique([id, founderId])
+}
+
+model FounderFact {
+  externalId String @id
+  founderId String @db.Uuid
+  sourceId String @db.Uuid
+  kind String
+  value String
+  normalizedValue String
+  evidenceStatus String
+  eligibleForReview Boolean
+  notes String?
+  matchReviewedAt DateTime? @db.Timestamptz
+  matchReviewUrl String?
+  founder Founder @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  source Source @relation(fields: [sourceId, founderId], references: [id, founderId], onDelete: Cascade)
+
+  @@index([founderId, kind])
+  @@index([sourceId, founderId])
+}
+
+model FounderResearchQueue {
+  founderId String @id @db.Uuid
+  tasks String[]
+  contactState String
+  exhaustive Boolean
+  elapsedSeconds Int?
+  founder Founder @relation(fields: [founderId], references: [id], onDelete: Cascade)
+}
+
+model DatasetDnsObservation {
+  domain String
+  checkedAt DateTime @db.Timestamptz
+  status String
+  detail String
+  mailboxStatus String
+
+  @@id([domain, checkedAt])
+}
+
+model ContactResearch {
+  id            String        @id @default(uuid()) @db.Uuid
+  key           String        @unique
+  externalId    String?       @unique
+  companyId     String        @db.Uuid
+  founderId     String?       @db.Uuid
+  contactType   String?
+  discoveryStatus String?
+  discoveryMethod String?
+  discoveryEvidence String?
+  sourceContext String?
+  sourcePublishedAt String?
+  sourceReviewedAt DateTime? @db.Timestamptz
+  contactFreshness String?
+  researchNotes String?
+  associationEvidence String?
+  dnsDetail String?
+  discoveredAt  DateTime?     @db.Timestamptz
+  patternFormat String?
+  address       String?
+  origin        ContactOrigin
+  sourceId      String?       @db.Uuid
+  syntaxStatus  String
+  domainStatus  String
+  mailboxStatus String
+  checkedAt     DateTime?     @db.Timestamptz
+  sendAllowed   Boolean       @default(false)
+  company       Company       @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  founder       Founder?      @relation(fields: [founderId, companyId], references: [id, companyId], onDelete: Cascade)
+  source        Source?       @relation(fields: [sourceId], references: [id])
+  verifications ContactVerification[]
+  mailboxEvidence ContactMailboxEvidence[]
+
+  @@index([founderId])
+  @@index([companyId, founderId])
+  @@index([address])
+}
+
+model ContactVerification {
+  id           String          @id @default(uuid()) @db.Uuid
+  contactId    String          @db.Uuid
+  address      String
+  domainStatus String
+  checks       Json
+  checkedAt    DateTime        @default(now()) @db.Timestamptz
+  contact      ContactResearch @relation(fields: [contactId], references: [id], onDelete: Cascade)
+
+  @@index([contactId, checkedAt])
+}
+
+model ContactMailboxEvidence {
+  id         String          @id @default(uuid()) @db.Uuid
+  contactId  String          @db.Uuid
+  address    String
+  status     String
+  url        String
+  finding    String
+  checkedAt  DateTime        @db.Timestamptz
+  contact    ContactResearch @relation(fields: [contactId], references: [id], onDelete: Cascade)
+
+  @@unique([contactId, address, url, checkedAt])
+  @@index([contactId, checkedAt])
+}
+
+model DirectoryReference {
+  key   String @id
+  value Json
+}
+
+model Preference {
+  userId   String @id @db.Uuid
+  settings Json
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ContactReview {
+  key        String   @id
+  founderExternalId String
+  url        String
+  outcome    String
+  method     String?
+  context    String?
+  publishedAt String?
+  elapsedSeconds Int?
+  checkedAt  DateTime @db.Timestamptz
+  founder    Founder  @relation(fields: [founderExternalId], references: [externalId], onDelete: Cascade)
+
+  @@index([founderExternalId])
+}
+
+model SavedFounder {
+  userId    String   @db.Uuid
+  founderId String   @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founder   Founder  @relation(fields: [founderId], references: [id], onDelete: Cascade)
+
+  @@id([userId, founderId])
+  @@index([userId, createdAt])
+  @@index([founderId])
+}
+
+model Draft {
+  id               String          @id @default(uuid()) @db.Uuid
+  userId           String          @db.Uuid
+  founderId        String          @db.Uuid
+  currentRevision  Int             @default(1)
+  approvedRevision Int?
+  approvedAt       DateTime?       @db.Timestamptz
+  archivedAt       DateTime?       @db.Timestamptz
+  createdAt        DateTime        @default(now()) @db.Timestamptz
+  updatedAt        DateTime        @updatedAt @db.Timestamptz
+  user             User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founder          Founder         @relation(fields: [founderId], references: [id])
+  revisions        DraftRevision[]
+  attempts         SendAttempt[]
+  events           OutreachEvent[]
+
+  @@unique([id, userId])
+  @@index([userId, archivedAt, updatedAt])
+  @@index([founderId])
+}
+
+model DraftRevision {
+  draftId        String       @db.Uuid
+  revision       Int
+  subject        String
+  body           String
+  evidence       Json
+  factIds        String[]
+  profileVersion Int
+  provider       String
+  model          String?
+  goal           String
+  tone           String
+  createdAt      DateTime     @default(now()) @db.Timestamptz
+  approvedAt     DateTime?    @db.Timestamptz
+  draft          Draft        @relation(fields: [draftId], references: [id], onDelete: Cascade)
+  attempts       SendAttempt[]
+
+  @@id([draftId, revision])
+}
+
+model SendAttempt {
+  id              String        @id @default(uuid()) @db.Uuid
+  userId          String        @db.Uuid
+  draftId         String        @db.Uuid
+  revision        Int
+  idempotencyKey  String        @unique @db.Uuid
+  actualRecipient String
+  mode            String
+  status          MailStatus    @default(PENDING)
+  messageId       String?
+  errorCode       String?
+  createdAt       DateTime      @default(now()) @db.Timestamptz
+  completedAt     DateTime?     @db.Timestamptz
+  receiptAt       DateTime?     @db.Timestamptz
+  checkedAt       DateTime?     @db.Timestamptz
+  deliveredAt     DateTime?     @db.Timestamptz
+  providerEvent   String?
+  deliveryEvents  EmailDeliveryEvent[]
+  user            User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  draft           Draft         @relation(fields: [draftId, userId], references: [id, userId], onDelete: Cascade)
+  version         DraftRevision @relation(fields: [draftId, revision], references: [draftId, revision], onDelete: Cascade)
+
+  @@unique([draftId, revision])
+  @@index([userId, createdAt])
+}
+
+model EmailDeliveryEvent {
+  id            String      @id @default(uuid()) @db.Uuid
+  attemptId     String      @db.Uuid
+  status        MailStatus
+  providerEvent String?
+  errorCode     String?
+  observedAt    DateTime    @default(now()) @db.Timestamptz
+  attempt       SendAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@index([attemptId, observedAt])
+}
+
+model OutreachEvent {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  founderId String   @db.Uuid
+  draftId   String?  @db.Uuid
+  type      String
+  notes     String?
+  createdAt DateTime @default(now()) @db.Timestamptz
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founder   Founder  @relation(fields: [founderId], references: [id])
+  draft     Draft?   @relation(fields: [draftId, userId], references: [id, userId], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([draftId, userId])
+  @@index([founderId])
+}

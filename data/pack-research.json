@@ -1,0 +1,34 @@
+{
+  "companies": [
+    {
+      "id": "S005", "website": "https://frappe.io", "city": "Mumbai",
+      "india": "Frappe lists an office in Mumbai, Maharashtra.",
+      "url": "https://frappe.io/contact"
+    },
+    {
+      "id": "S007", "website": "https://www.zepto.com", "city": "Bengaluru",
+      "india": "Zepto’s draft prospectus lists its corporate office in Bengaluru and registered office in Mumbai.",
+      "url": "https://investors.zepto.com/documents/Zepto%20Limited%20-%20UDRHP-I.pdf#page=3"
+    },
+    {
+      "id": "S011", "website": "https://gromo.in", "city": "Gurugram",
+      "india": "GroMo reports its Gurugram headquarters and describes its Indian financial-product platform.",
+      "url": "https://gromo.in/blog/gromo-support/"
+    }
+  ],
+  "contacts": [
+    { "id": "review-S001-support", "company": "S001", "address": "support@sarvam.ai", "type": "company_support", "url": "https://docs.sarvam.ai/api/getting-started/help" },
+    { "id": "review-S004-support", "company": "S004", "address": "support@appsmith.com", "type": "company_support", "url": "https://docs.appsmith.com/product/support" },
+    { "id": "review-S005-incubator", "company": "S005", "founder": "S005-F01", "address": "rushabh@frappe.io", "type": "incubator_correspondence", "url": "https://frappe.io/incubator/terms" },
+    { "id": "review-S011-support", "company": "S011", "address": "support@gromo.in", "type": "company_support", "url": "https://gromo.in/term-condition" }
+  ],
+  "reviews": [
+    { "founders": ["S001-F01", "S001-F02"], "url": "https://www.sarvam.ai/about-us", "outcome": "Company biography identifies both co-founders. No individual professional address found on the page." },
+    { "founders": ["S004-F01", "S004-F02", "S004-F03"], "url": "https://www.appsmith.com/team", "outcome": "Official leadership page lists founder roles. No individual professional address found on the page." },
+    { "founders": ["S005-F01"], "url": "https://frappe.io/incubator/terms", "outcome": "Frappe’s public terms list a company-domain address for founder Rushabh Mehta. Its stated use is incubator correspondence." },
+    { "founders": ["S005-F01"], "url": "https://frappe.io/about/rushabh-mehta", "outcome": "The official profile identifies Rushabh Mehta as the founder and describes his work on Frappe Framework and ERP." },
+    { "founders": ["S007-F01", "S007-F02"], "url": "https://investors.zepto.com/governance/", "outcome": "Official executive directory lists founder roles. No individual professional address found on the page." },
+    { "founders": ["S011-F01", "S011-F02"], "url": "https://gromo.in/about-us", "outcome": "Official team page identifies founders. No individual professional address found on the page." }
+  ],
+  "checkedAt": "2026-12-06"
+}

@@ -1,0 +1,38 @@
+{
+  "research_snapshot": "2026-12-06",
+  "paid_email_discovery_api_calls": 0,
+  "paid_verification_api_calls": 0,
+  "direct_paid_tool_fees_inr": 0,
+  "human_research_minutes_measured": null,
+  "sample": "Targeted, nonrandom searches; 5 published individual contacts found; do not extrapolate this yield as a measured population success rate.",
+  "dataset_contact_coverage": {
+    "published_individual_contacts": 5,
+    "founders": 63,
+    "percent": 7.94
+  },
+  "cost_formula": "1000 * assumed_minutes_per_founder / 60 * hourly_rate_inr + tool_fees_inr",
+  "illustrative_scenarios": [
+    {
+      "minutes_per_founder": 2,
+      "hourly_rate_inr": 300,
+      "hours": 33.33,
+      "labour_cost_inr": 10000,
+      "tool_fees_inr_assumed": 0
+    },
+    {
+      "minutes_per_founder": 5,
+      "hourly_rate_inr": 300,
+      "hours": 83.33,
+      "labour_cost_inr": 25000,
+      "tool_fees_inr_assumed": 0
+    },
+    {
+      "minutes_per_founder": 10,
+      "hourly_rate_inr": 300,
+      "hours": 166.67,
+      "labour_cost_inr": 50000,
+      "tool_fees_inr_assumed": 0
+    }
+  ],
+  "limitations": "Illustrative costs, not timed benchmarks. Excludes internet, hardware, infrastructure, general AI service charges, and optional paid provider fees. No cost per verified mailbox can be estimated because none was verified."
+}

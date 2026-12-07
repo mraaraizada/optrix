@@ -1,0 +1,675 @@
+[
+  {
+    "id": "S001",
+    "name": "Sarvam AI",
+    "website_url": "https://www.sarvam.ai",
+    "city": null,
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "AI",
+    "description": "Indian-language AI platform",
+    "source_ids": [
+      "S001-company"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "NLP",
+      "Backend"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S002",
+    "name": "HealthPlix",
+    "website_url": "https://www.healthplix.com",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "HealthTech",
+    "description": "Clinical records software with assistive AI",
+    "source_ids": [
+      "S002-company"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "Full-stack",
+      "Healthcare"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S003",
+    "name": "Eka Care",
+    "website_url": "https://eka.care",
+    "city": null,
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "HealthTech",
+    "description": "Personal health record and vital monitoring app",
+    "source_ids": [
+      "S003-company"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Backend",
+      "Healthcare"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S004",
+    "name": "Appsmith",
+    "website_url": "https://www.appsmith.com",
+    "city": null,
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "Developer tools",
+    "description": "Open-source internal application development platform",
+    "source_ids": [
+      "S004-company",
+      "S004-supplement"
+    ],
+    "technical_relevance_tags": [
+      "Frontend",
+      "Full-stack",
+      "Developer tools"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S005",
+    "name": "Frappe",
+    "website_url": "https://frappe.io",
+    "city": null,
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "Enterprise SaaS",
+    "description": "Software product and services company",
+    "source_ids": [
+      "S005-company",
+      "S005-enrichment"
+    ],
+    "technical_relevance_tags": [
+      "Full-stack",
+      "Backend"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S006",
+    "name": "Meesho",
+    "website_url": "https://www.meesho.com",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "E-commerce",
+    "description": "Online marketplace for sellers and consumers",
+    "source_ids": [
+      "S006-company",
+      "S006-enrichment"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Backend",
+      "Data analytics"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": "public_company",
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S007",
+    "name": "Zepto",
+    "website_url": "https://www.zeptonow.com/",
+    "city": "Mumbai",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "Quick commerce",
+    "description": "Grocery delivery via micro-warehouses",
+    "source_ids": [
+      "S007-company",
+      "S007-enrichment",
+      "S007-location-review"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Backend",
+      "Logistics"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S008",
+    "name": "Razorpay",
+    "website_url": "https://razorpay.com",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "FinTech",
+    "description": "Payments and business banking infrastructure",
+    "source_ids": [
+      "S008-company",
+      "S008-supplement"
+    ],
+    "technical_relevance_tags": [
+      "Backend",
+      "APIs",
+      "FinTech"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S009",
+    "name": "Cashfree Payments",
+    "website_url": "https://www.cashfree.com",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "FinTech",
+    "description": "Digital payment and payout APIs",
+    "source_ids": [
+      "S009-company",
+      "S009-supplement"
+    ],
+    "technical_relevance_tags": [
+      "Backend",
+      "APIs",
+      "FinTech"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S010",
+    "name": "Kosh",
+    "website_url": "https://getkosh.com",
+    "city": "Gurugram",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "FinTech",
+    "description": "Digital lending for blue-collar workers",
+    "source_ids": [
+      "S010-company"
+    ],
+    "technical_relevance_tags": [
+      "Backend",
+      "Data analytics",
+      "FinTech"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S011",
+    "name": "GroMo",
+    "website_url": "https://www.gromo.in",
+    "city": "Gurugram",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "FinTech",
+    "description": "Financial product distribution through independent agents",
+    "source_ids": [
+      "S011-company",
+      "S011-enrichment"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Data analytics",
+      "FinTech"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": "https://www.ycombinator.com/companies/gromo/jobs",
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S012",
+    "name": "EduRev",
+    "website_url": "http://edurev.in",
+    "city": "Chandigarh",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "EdTech",
+    "description": "Digital learning application",
+    "source_ids": [
+      "S012-company"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Frontend",
+      "Education"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S013",
+    "name": "ZOKO",
+    "website_url": "https://www.zoko.io",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "Commerce SaaS",
+    "description": "WhatsApp commerce tools for Shopify merchants",
+    "source_ids": [
+      "S013-company"
+    ],
+    "technical_relevance_tags": [
+      "Full-stack",
+      "AI/ML",
+      "APIs"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S014",
+    "name": "TagMango",
+    "website_url": "https://www.tagmango.com",
+    "city": "Kolkata",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "Creator economy",
+    "description": "Software for paid creator communities",
+    "source_ids": [
+      "S014-company"
+    ],
+    "technical_relevance_tags": [
+      "Full-stack",
+      "Frontend",
+      "Payments"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S015",
+    "name": "udaan",
+    "website_url": "https://udaan.com",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "B2B commerce",
+    "description": "Wholesale commerce and supply-chain platform",
+    "source_ids": [
+      "S015-company",
+      "S015-enrichment"
+    ],
+    "technical_relevance_tags": [
+      "Backend",
+      "Logistics",
+      "Data analytics"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S016",
+    "name": "smallcase",
+    "website_url": "https://www.smallcase.com",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "WealthTech",
+    "description": "Investment technology for capital markets",
+    "source_ids": [
+      "S016-company",
+      "S016-supplement"
+    ],
+    "technical_relevance_tags": [
+      "FinTech",
+      "Data analytics",
+      "Full-stack"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S017",
+    "name": "OkCredit",
+    "website_url": "https://www.okcredit.in",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "FinTech",
+    "description": "Digital bookkeeping for businesses",
+    "source_ids": [
+      "S017-company"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Backend",
+      "FinTech"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S018",
+    "name": "Bimaplan",
+    "website_url": "https://www.bimaplan.co",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "InsurTech",
+    "description": "Affordable insurance distribution platform",
+    "source_ids": [
+      "S018-company"
+    ],
+    "technical_relevance_tags": [
+      "Backend",
+      "APIs",
+      "FinTech"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S019",
+    "name": "CashBook",
+    "website_url": "https://cashbook.in",
+    "city": "Bengaluru",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "FinTech",
+    "description": "Employee expense management using UPI wallets",
+    "source_ids": [
+      "S019-company"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Backend",
+      "FinTech"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S020",
+    "name": "Kaagaz",
+    "website_url": "https://kaagaz.app",
+    "city": "Gurugram",
+    "india_connection": "India-focused or India-origin; legal headquarters not established",
+    "industry": "Productivity SaaS",
+    "description": "Mobile document management suite",
+    "source_ids": [
+      "S020-company"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Backend",
+      "Productivity"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S021",
+    "name": "SuperKalam",
+    "website_url": "https://superkalam.com",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "EdTech",
+    "description": "AI-assisted exam preparation and personalised learning",
+    "source_ids": [
+      "S021-company",
+      "S021-enrichment"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "NLP",
+      "Full-stack"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": "https://www.ycombinator.com/companies/superkalam/jobs",
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S022",
+    "name": "DrDroid",
+    "website_url": "https://drdroid.io",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "Developer tools",
+    "description": "AI tooling for debugging and infrastructure incident response",
+    "source_ids": [
+      "S022-company"
+    ],
+    "technical_relevance_tags": [
+      "Backend",
+      "DevOps",
+      "AI/ML",
+      "Data Engineering"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S023",
+    "name": "Decentro",
+    "website_url": "https://decentro.tech",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "FinTech",
+    "description": "Banking integration platform for financial APIs",
+    "source_ids": [
+      "S023-company"
+    ],
+    "technical_relevance_tags": [
+      "Backend",
+      "REST APIs",
+      "Full-stack"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S024",
+    "name": "Retape",
+    "website_url": "https://www.retape.ai",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "FinTech",
+    "description": "AI workflows for debt settlement businesses",
+    "source_ids": [
+      "S024-company"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "Backend",
+      "Full-stack"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S025",
+    "name": "FamPay",
+    "website_url": "https://fampay.in",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "FinTech",
+    "description": "Consumer payments designed for teenagers in India",
+    "source_ids": [
+      "S025-company"
+    ],
+    "technical_relevance_tags": [
+      "Mobile",
+      "Backend",
+      "Full-stack"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S026",
+    "name": "Redapto",
+    "website_url": "https://www.redapto.com",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "AI",
+    "description": "AI orchestration for complex operational workflows",
+    "source_ids": [
+      "S026-company"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "Backend",
+      "Data Engineering"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S027",
+    "name": "Ressl AI",
+    "website_url": "https://ressl.ai",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "AI",
+    "description": "Platform for training, evaluating and deploying autonomous agents",
+    "source_ids": [
+      "S027-company"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "Backend",
+      "Data Engineering"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S028",
+    "name": "CORE",
+    "website_url": "https://getcore.me",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "Developer tools",
+    "description": "Self-hostable open-source AI personal assistant",
+    "source_ids": [
+      "S028-company"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "Backend",
+      "Data Engineering",
+      "Full-stack"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S029",
+    "name": "Slidely AI",
+    "website_url": "https://slidely.ai",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "Productivity SaaS",
+    "description": "AI editing and creation of PowerPoint presentations",
+    "source_ids": [
+      "S029-company"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "Frontend",
+      "Full-stack"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  },
+  {
+    "id": "S030",
+    "name": "MySivi",
+    "website_url": "https://www.mysivi.ai",
+    "city": "Bengaluru",
+    "india_connection": "Bengaluru, India location reported in YC directory; legal headquarters not independently established",
+    "industry": "EdTech",
+    "description": "AI-supported English speaking practice",
+    "source_ids": [
+      "S030-company"
+    ],
+    "technical_relevance_tags": [
+      "AI/ML",
+      "NLP",
+      "Mobile",
+      "Full-stack"
+    ],
+    "technical_tags_basis": "analyst inference from product, not confirmed tech stack or vacancy",
+    "hiring_status": "unknown",
+    "careers_url": null,
+    "stage": null,
+    "reviewed_at": "2026-12-06"
+  }
+]

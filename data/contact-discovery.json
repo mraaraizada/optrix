@@ -1,0 +1,50 @@
+{
+  "contacts": [
+    {
+      "key": "razorpay-harshil-leadership-review", "company": "S008", "founder": "Harshil Mathur", "kind": "unavailable",
+      "method": "official_team", "url": "https://razorpay.com/newsroom/leadership-team/", "reviewedAt": "2026-12-06",
+      "statement": "The reviewed leadership roster identifies the co-founder and CEO. The roster does not list an individual business email."
+    },
+    {
+      "key": "razorpay-shashank-leadership-review", "company": "S008", "founder": "Shashank Kumar", "kind": "unavailable",
+      "method": "official_team", "url": "https://razorpay.com/newsroom/leadership-team/", "reviewedAt": "2026-12-06",
+      "statement": "The reviewed leadership roster identifies the co-founder and managing director. The roster does not list an individual business email."
+    },
+    {
+      "key": "browserstack-nakul-leadership-review", "company": "browserstack.com", "founder": "Nakul Aggarwal", "kind": "unavailable",
+      "method": "official_team", "url": "https://www.browserstack.com/company/leadership/nakul-aggarwal", "reviewedAt": "2026-12-06",
+      "statement": "The official biography documents education and technology leadership. The page does not list an individual business email."
+    },
+    {
+      "key": "browserstack-ritesh-leadership-review", "company": "browserstack.com", "founder": "Ritesh Arora", "kind": "unavailable",
+      "method": "official_team", "url": "https://www.browserstack.com/company/leadership/ritesh-arora", "reviewedAt": "2026-12-06",
+      "statement": "The official biography describes education and company leadership. The page does not list an individual business email."
+    },
+    {
+      "key": "pixxel-awais-leadership-review", "company": "pixxel.space", "founder": "Awais Ahmed", "kind": "unavailable",
+      "method": "official_team", "url": "https://www.pixxel.space/team", "reviewedAt": "2026-12-06",
+      "statement": "The team directory identifies the founder and CEO. The page does not list an individual business email."
+    },
+    {
+      "key": "pixxel-kshitij-leadership-review", "company": "pixxel.space", "founder": "Kshitij Khandelwal", "kind": "unavailable",
+      "method": "official_team", "url": "https://www.pixxel.space/team", "reviewedAt": "2026-12-06",
+      "statement": "The team directory identifies the founder and CTO. The page does not list an individual business email."
+    },
+    {
+      "key": "decentro-rohit-leadership-review", "company": "S023", "founder": "Rohit Taneja", "kind": "unavailable",
+      "method": "official_team", "url": "https://decentro.tech/global/about", "reviewedAt": "2026-12-06",
+      "statement": "The company biography lists earlier work and the current leadership role. The page does not list an individual business email."
+    }
+  ],
+  "founderFacts": [
+    { "key": "razorpay-harshil-role", "company": "S008", "founder": "Harshil Mathur", "kind": "role", "value": "Co-founder and CEO", "url": "https://razorpay.com/newsroom/leadership-team/", "reviewedAt": "2026-12-06" },
+    { "key": "razorpay-shashank-role", "company": "S008", "founder": "Shashank Kumar", "kind": "role", "value": "Co-founder and Managing Director", "url": "https://razorpay.com/newsroom/leadership-team/", "reviewedAt": "2026-12-06" },
+    { "key": "browserstack-nakul-profile", "company": "browserstack.com", "founder": "Nakul Aggarwal", "kind": "profile", "value": "Official leadership biography", "url": "https://www.browserstack.com/company/leadership/nakul-aggarwal", "reviewedAt": "2026-12-06" },
+    { "key": "browserstack-ritesh-profile", "company": "browserstack.com", "founder": "Ritesh Arora", "kind": "profile", "value": "Official leadership biography", "url": "https://www.browserstack.com/company/leadership/ritesh-arora", "reviewedAt": "2026-12-06" },
+    { "key": "pixxel-awais-role", "company": "pixxel.space", "founder": "Awais Ahmed", "kind": "role", "value": "Founder and CEO", "url": "https://www.pixxel.space/team", "reviewedAt": "2026-12-06" },
+    { "key": "pixxel-kshitij-role", "company": "pixxel.space", "founder": "Kshitij Khandelwal", "kind": "role", "value": "Founder and CTO", "url": "https://www.pixxel.space/team", "reviewedAt": "2026-12-06" },
+    { "key": "decentro-rohit-role", "company": "S023", "founder": "Rohit Taneja", "kind": "role", "value": "Co-founder and CEO", "url": "https://decentro.tech/global/about", "reviewedAt": "2026-12-06" },
+    { "key": "decentro-rohit-iit", "company": "S023", "founder": "Rohit Taneja", "kind": "education", "value": "Decentro reports that Rohit Taneja graduated from IIT Delhi.", "institutionOrEmployer": "IIT Delhi", "url": "https://decentro.tech/global/about", "reviewedAt": "2026-12-06" },
+    { "key": "decentro-rohit-sony", "company": "S023", "founder": "Rohit Taneja", "kind": "employment", "value": "Decentro reports that Rohit Taneja worked at Sony in Japan.", "institutionOrEmployer": "Sony Japan", "url": "https://decentro.tech/global/about", "reviewedAt": "2026-12-06" }
+  ]
+}

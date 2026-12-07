@@ -1,0 +1,42 @@
+{
+  "version": "3.0",
+  "research_snapshot": "2026-12-06",
+  "startups": 30,
+  "founders": 63,
+  "source_records": 143,
+  "source_urls_unique": 61,
+  "individual_emails_found": 5,
+  "public_shared_contacts": 5,
+  "mailboxes_verified": 0,
+  "dns_checks_attempted": 7,
+  "dns_checks_successful": 0,
+  "dns_contact_rows_checked": 10,
+  "founders_with_background": 55,
+  "structured_founder_facts": 40,
+  "known_cities": [
+    "Bengaluru",
+    "Chandigarh",
+    "Gurugram",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "industries": 14,
+  "fictional_test_profiles": 8,
+  "startups_with_website": 30,
+  "historical_individual_contact_sources": 4,
+  "research_scope": "Targeted enrichment; not comprehensive founder-by-founder research. Original source records retained, not all independently re-reviewed.",
+  "application_tests_executed": false,
+  "database_import_executed": false,
+  "structural_validation": "PASS",
+  "validation_checks": [
+    "unique IDs and email addresses",
+    "parent and source relationships",
+    "one individual contact record per founder",
+    "structured fact source ownership",
+    "all founder contact sending disabled",
+    "matching weights total 100",
+    "synthetic fixture isolation",
+    "basic email syntax",
+    "quality counts reconciled"
+  ]
+}

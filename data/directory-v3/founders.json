@@ -1,0 +1,922 @@
+[
+  {
+    "id": "S001-F01",
+    "startup_id": "S001",
+    "name": "Vivek Raghavan",
+    "role_as_reported": "Co-founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Experience with Indian digital public infrastructure",
+    "profile_url": null,
+    "source_ids": [
+      "S001-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S001-F02",
+    "startup_id": "S001",
+    "name": "Pratyush Kumar",
+    "role_as_reported": "Co-founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Work on open-source AI for Indian languages",
+    "profile_url": null,
+    "source_ids": [
+      "S001-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S002-F01",
+    "startup_id": "S002",
+    "name": "Sandeep Gudibanda",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": null,
+    "profile_url": null,
+    "source_ids": [
+      "S002-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "unavailable"
+  },
+  {
+    "id": "S003-F01",
+    "startup_id": "S003",
+    "name": "Vikalp Sahni",
+    "role_as_reported": "Founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Previously helped establish GoIbibo; subsequently founded Eka Care.",
+    "profile_url": null,
+    "source_ids": [
+      "S003-F01-source",
+      "S003-F01-enrichment",
+      "S003-F01-role-review"
+    ],
+    "reviewed_at": "2026-12-06",
+    "role_source_reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S003-F02",
+    "startup_id": "S003",
+    "name": "Deepak Tuli",
+    "role_as_reported": "Co-founder & COO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Previously helped establish GoIbibo; subsequently co-founded Eka Care.",
+    "profile_url": null,
+    "source_ids": [
+      "S003-F02-source",
+      "S003-F02-enrichment",
+      "S003-F02-role-review"
+    ],
+    "reviewed_at": "2026-12-06",
+    "role_source_reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S004-F01",
+    "startup_id": "S004",
+    "name": "Abhishek Nayak",
+    "role_as_reported": "Co-founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Previously co-founded Bicycle AI and Wise Mobile Technology and served as director of product at Ezetap.",
+    "profile_url": "https://community.appsmith.com/a/abhisheknayak",
+    "source_ids": [
+      "S004-F01-source",
+      "S004-F01-enrichment",
+      "S004-F01-role-review"
+    ],
+    "reviewed_at": "2026-12-06",
+    "role_source_reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S004-F02",
+    "startup_id": "S004",
+    "name": "Arpit Mohan",
+    "role_as_reported": "Co-founder & CTO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Backend engineering experience at CureFit; previously built internal software and co-founded two ventures with Abhishek Nayak.",
+    "profile_url": null,
+    "source_ids": [
+      "S004-F02-source",
+      "S004-F02-enrichment",
+      "S004-F02-role-review"
+    ],
+    "reviewed_at": "2026-12-06",
+    "role_source_reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S004-F03",
+    "startup_id": "S004",
+    "name": "Nikhil Nandagopal",
+    "role_as_reported": "Co-founder & CPO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Investor profile describes prior entrepreneurial experience and familiarity with internal software tools.",
+    "profile_url": null,
+    "source_ids": [
+      "S004-F03-source",
+      "S004-F03-enrichment",
+      "S004-F03-role-review"
+    ],
+    "reviewed_at": "2026-12-06",
+    "role_source_reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S005-F01",
+    "startup_id": "S005",
+    "name": "Rushabh Mehta",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Studied production and industrial engineering; began developing the Frappe framework and ERP software in 2005.",
+    "profile_url": "https://frappe.io/about/Rushabh%20Mehta",
+    "source_ids": [
+      "S005-F01-source",
+      "S005-F01-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S006-F01",
+    "startup_id": "S006",
+    "name": "Vidit Aatrey",
+    "role_as_reported": "Founder/CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Studied engineering at IIT Delhi and previously worked at ITC and InMobi.",
+    "profile_url": null,
+    "source_ids": [
+      "S006-F01-source",
+      "S006-F01-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S006-F02",
+    "startup_id": "S006",
+    "name": "Sanjeev Barnwal",
+    "role_as_reported": "Founder/CTO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Studied engineering at IIT Delhi and worked on camera technology at Sony in Japan.",
+    "profile_url": null,
+    "source_ids": [
+      "S006-F02-source",
+      "S006-F02-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S007-F01",
+    "startup_id": "S007",
+    "name": "Aadit Palicha",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Attended Stanford University and left before graduating to build Zepto.",
+    "profile_url": null,
+    "source_ids": [
+      "S007-F01-source",
+      "S007-F01-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S007-F02",
+    "startup_id": "S007",
+    "name": "Kaivalya Vohra",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Attended Stanford University and left before graduating to build Zepto.",
+    "profile_url": null,
+    "source_ids": [
+      "S007-F02-source",
+      "S007-F02-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S008-F01",
+    "startup_id": "S008",
+    "name": "Harshil Mathur",
+    "role_as_reported": "Co-founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "IIT Roorkee; previously Schlumberger",
+    "profile_url": null,
+    "source_ids": [
+      "S008-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S008-F02",
+    "startup_id": "S008",
+    "name": "Shashank Kumar",
+    "role_as_reported": "Co-founder & MD",
+    "current_role_independently_confirmed": false,
+    "professional_background": "IIT Roorkee; previously Microsoft",
+    "profile_url": null,
+    "source_ids": [
+      "S008-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S009-F01",
+    "startup_id": "S009",
+    "name": "Akash Sinha",
+    "role_as_reported": "Co-founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Alumnus of IIIT Hyderabad.",
+    "profile_url": null,
+    "source_ids": [
+      "S009-F01-source",
+      "S009-F01-enrichment",
+      "S009-F01-role-review"
+    ],
+    "reviewed_at": "2026-12-06",
+    "role_source_reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S009-F02",
+    "startup_id": "S009",
+    "name": "Reeju Datta",
+    "role_as_reported": "Co-founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Graduated from IIT Kharagpur.",
+    "profile_url": null,
+    "source_ids": [
+      "S009-F02-source",
+      "S009-F02-enrichment",
+      "S009-F02-role-review"
+    ],
+    "reviewed_at": "2026-12-06",
+    "role_source_reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S010-F01",
+    "startup_id": "S010",
+    "name": "Sahil Bansal",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "IIT Delhi; previously Goldman Sachs quantitative strategy",
+    "profile_url": null,
+    "source_ids": [
+      "S010-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S010-F02",
+    "startup_id": "S010",
+    "name": "Aayush Goel",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "IIT Delhi; previously Goldman Sachs",
+    "profile_url": null,
+    "source_ids": [
+      "S010-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S011-F01",
+    "startup_id": "S011",
+    "name": "Ankit Khandelwal",
+    "role_as_reported": "Founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "IIT Delhi; former Unicommerce COO and Priyaasi co-founder",
+    "profile_url": null,
+    "source_ids": [
+      "S011-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S011-F02",
+    "startup_id": "S011",
+    "name": "Darpan Khurana",
+    "role_as_reported": "Co-founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Former Oracle software engineer; strategy and BI at Snapdeal and Housing.com",
+    "profile_url": null,
+    "source_ids": [
+      "S011-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S012-F01",
+    "startup_id": "S012",
+    "name": "Hardik Dhamija",
+    "role_as_reported": "Co-founder & COO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Secondary directory reports study of information technology at Panjab University and prior roles at uTrade Solutions and Solutions for Schools.",
+    "profile_url": null,
+    "source_ids": [
+      "S012-F01-source",
+      "S012-F01-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S012-F02",
+    "startup_id": "S012",
+    "name": "Kunaal Satija",
+    "role_as_reported": "Founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Secondary directory reports study at Panjab University and prior backend/operations and product roles at uTrade Solutions and Solutions for Schools.",
+    "profile_url": null,
+    "source_ids": [
+      "S012-F02-source",
+      "S012-F02-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S013-F01",
+    "startup_id": "S013",
+    "name": "Arjun Paul",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": null,
+    "profile_url": null,
+    "source_ids": [
+      "S013-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "unavailable"
+  },
+  {
+    "id": "S014-F01",
+    "startup_id": "S014",
+    "name": "Mohammad Hasan",
+    "role_as_reported": "Co-founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Started Fleapo, a software development services business",
+    "profile_url": null,
+    "source_ids": [
+      "S014-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S014-F02",
+    "startup_id": "S014",
+    "name": "Divyanshu Damani",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": null,
+    "profile_url": null,
+    "source_ids": [
+      "S014-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "unavailable"
+  },
+  {
+    "id": "S015-F01",
+    "startup_id": "S015",
+    "name": "Amod Malviya",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Led technology at Flipkart; studied electrical engineering at IIT Kharagpur.",
+    "profile_url": null,
+    "source_ids": [
+      "S015-F01-source",
+      "S015-F01-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S015-F02",
+    "startup_id": "S015",
+    "name": "Sujeet Kumar",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Former Flipkart president of operations; helped build Ekart; studied civil engineering at IIT Delhi.",
+    "profile_url": null,
+    "source_ids": [
+      "S015-F02-source",
+      "S015-F02-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S015-F03",
+    "startup_id": "S015",
+    "name": "Vaibhav Gupta",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Former senior Flipkart executive before co-founding udaan.",
+    "profile_url": null,
+    "source_ids": [
+      "S015-F03-source",
+      "S015-F03-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S016-F01",
+    "startup_id": "S016",
+    "name": "Vasanth Kamath",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": null,
+    "profile_url": null,
+    "source_ids": [
+      "S016-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "unavailable"
+  },
+  {
+    "id": "S016-F02",
+    "startup_id": "S016",
+    "name": "Anugrah Shrivastava",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": null,
+    "profile_url": null,
+    "source_ids": [
+      "S016-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "unavailable"
+  },
+  {
+    "id": "S016-F03",
+    "startup_id": "S016",
+    "name": "Rohan Gupta",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": null,
+    "profile_url": null,
+    "source_ids": [
+      "S016-F03-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "unavailable"
+  },
+  {
+    "id": "S017-F01",
+    "startup_id": "S017",
+    "name": "Gaurav Kumar",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": null,
+    "profile_url": null,
+    "source_ids": [
+      "S017-F01-source",
+      "S017-F01-identity-review"
+    ],
+    "reviewed_at": "2026-12-06",
+    "research_note": "University profile uses a different surname for one OkCredit co-founder; confirm identity before using any background claims.",
+    "background_evidence_status": "unavailable"
+  },
+  {
+    "id": "S017-F02",
+    "startup_id": "S017",
+    "name": "Harsh Pokharna",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Mechanical engineering graduate of IIT Kanpur; previously associated with Intel, Flipkart and JioMoney.",
+    "profile_url": "https://www.iitk.ac.in/dora/profile/Mr-Harsh-Pokharna",
+    "source_ids": [
+      "S017-F02-source",
+      "S017-F02-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S017-F03",
+    "startup_id": "S017",
+    "name": "Aditya Prasad",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Materials science and engineering graduate of IIT Kanpur; previously worked in product and Android architecture at JioMoney and data science at Fuzzy Logix.",
+    "profile_url": "https://iitk.ac.in/dora/profile/Mr-Aditya-Prasad",
+    "source_ids": [
+      "S017-F03-source",
+      "S017-F03-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S018-F01",
+    "startup_id": "S018",
+    "name": "Vikul Goyal",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "IIT Guwahati and Harvard Business School; founded Carcrew",
+    "profile_url": null,
+    "source_ids": [
+      "S018-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S019-F01",
+    "startup_id": "S019",
+    "name": "Vivek Kumar",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Secondary directory reports study at IIM Indore.",
+    "profile_url": null,
+    "source_ids": [
+      "S019-F01-source",
+      "S019-F01-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S019-F02",
+    "startup_id": "S019",
+    "name": "Ashutosh Pathak",
+    "role_as_reported": "Founder; CTO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Secondary directory reports computer science studies at IIT Delhi and software development at VMock before co-founding an earlier venture.",
+    "profile_url": null,
+    "source_ids": [
+      "S019-F02-source",
+      "S019-F02-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S020-F01",
+    "startup_id": "S020",
+    "name": "Snehanshu Gandhi",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "IIT Bombay; ISB Hyderabad",
+    "profile_url": null,
+    "source_ids": [
+      "S020-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S020-F02",
+    "startup_id": "S020",
+    "name": "Tamanjit Bindra",
+    "role_as_reported": "Technical co-founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Java and backend development",
+    "profile_url": null,
+    "source_ids": [
+      "S020-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S020-F03",
+    "startup_id": "S020",
+    "name": "Gaurav Shrishrimal",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Growth and marketing",
+    "profile_url": null,
+    "source_ids": [
+      "S020-F03-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S021-F01",
+    "startup_id": "S021",
+    "name": "Vimal Singh Rathore",
+    "role_as_reported": "Founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Previously founded Coursavy and worked in growth at Unacademy.",
+    "profile_url": null,
+    "source_ids": [
+      "S021-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S021-F02",
+    "startup_id": "S021",
+    "name": "Aseem Gupta",
+    "role_as_reported": "Founder & CTO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Former early engineering team member at Razorpay; experience building consumer products.",
+    "profile_url": null,
+    "source_ids": [
+      "S021-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S022-F01",
+    "startup_id": "S022",
+    "name": "Siddarth Jain",
+    "role_as_reported": "Co-founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Previously at Accel and Shadowfax; studied electrical engineering at IIT Delhi.",
+    "profile_url": null,
+    "source_ids": [
+      "S022-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S022-F02",
+    "startup_id": "S022",
+    "name": "Dipesh Mittal",
+    "role_as_reported": "Founder / architect",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Software engineering background at Shadowfax, Labstreet and PayPal.",
+    "profile_url": null,
+    "source_ids": [
+      "S022-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S023-F01",
+    "startup_id": "S023",
+    "name": "Rohit Taneja",
+    "role_as_reported": "Founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Public profile describes interests in digital payments, blockchain and sustainability.",
+    "profile_url": null,
+    "source_ids": [
+      "S023-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S024-F01",
+    "startup_id": "S024",
+    "name": "Sahil Singla",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Computer science graduate of BITS Pilani; previously at Apple and Salesforce.",
+    "profile_url": null,
+    "source_ids": [
+      "S024-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S024-F02",
+    "startup_id": "S024",
+    "name": "Ankit Goyal",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Computer science graduate of IIT Bombay; previously at Quadeye.",
+    "profile_url": null,
+    "source_ids": [
+      "S024-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S024-F03",
+    "startup_id": "S024",
+    "name": "Shubham Rana",
+    "role_as_reported": "Founder (directory listing)",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Physics background at IISc and MBA from IIM Kozhikode; profile also lists Baselit, so current role needs review.",
+    "profile_url": null,
+    "source_ids": [
+      "S024-F03-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S025-F01",
+    "startup_id": "S025",
+    "name": "Sambhav Jain",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Public profile describes building payment products for teenagers.",
+    "profile_url": null,
+    "source_ids": [
+      "S025-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S025-F02",
+    "startup_id": "S025",
+    "name": "Kush Taneja",
+    "role_as_reported": "Founder (historical)",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Public profile says he founded FamPay and stepped away from daily operations.",
+    "profile_url": null,
+    "source_ids": [
+      "S025-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S026-F01",
+    "startup_id": "S026",
+    "name": "Anirudh Pupneja",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Previously built generative AI infrastructure at Coinbase; directory role labels conflict.",
+    "profile_url": null,
+    "source_ids": [
+      "S026-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S027-F01",
+    "startup_id": "S027",
+    "name": "Arushi Gandhi",
+    "role_as_reported": "Founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Public profile lists previous Microsoft experience.",
+    "profile_url": null,
+    "source_ids": [
+      "S027-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S027-F02",
+    "startup_id": "S027",
+    "name": "Abhishek E",
+    "role_as_reported": "Founder & CTO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Public profile lists IIT Bombay.",
+    "profile_url": null,
+    "source_ids": [
+      "S027-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S028-F01",
+    "startup_id": "S028",
+    "name": "Harshith Mullapudi",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Former Airbyte software engineer and founding engineer at Velocity, working on dashboards and pipelines.",
+    "profile_url": null,
+    "source_ids": [
+      "S028-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S028-F02",
+    "startup_id": "S028",
+    "name": "Manik Aggarwal",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Former product manager at Velocity and data scientist at American Express.",
+    "profile_url": null,
+    "source_ids": [
+      "S028-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S028-F03",
+    "startup_id": "S028",
+    "name": "Manoj K",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Public profile describes engineering leadership in data and backend systems.",
+    "profile_url": null,
+    "source_ids": [
+      "S028-F03-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S029-F01",
+    "startup_id": "S029",
+    "name": "Apoorve Singhal",
+    "role_as_reported": "Founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Computer science and AI studies at IIT Kharagpur; public profile describes AI research and software projects.",
+    "profile_url": null,
+    "source_ids": [
+      "S029-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S029-F02",
+    "startup_id": "S029",
+    "name": "Nikhil Shah",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Public profile describes machine learning and computer vision research; current company role needs confirmation.",
+    "profile_url": null,
+    "source_ids": [
+      "S029-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S030-F01",
+    "startup_id": "S030",
+    "name": "Akshay Sanghai",
+    "role_as_reported": "Founder & CEO",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Public profile describes product, growth and operations responsibilities.",
+    "profile_url": null,
+    "source_ids": [
+      "S030-F01-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S030-F02",
+    "startup_id": "S030",
+    "name": "Shivam Gupta",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": null,
+    "profile_url": null,
+    "source_ids": [
+      "S030-F02-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "unavailable"
+  },
+  {
+    "id": "S030-F03",
+    "startup_id": "S030",
+    "name": "Anoop Jaiswal",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Former software developer at Kredily; studied at NIT Jamshedpur.",
+    "profile_url": null,
+    "source_ids": [
+      "S030-F03-source"
+    ],
+    "reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  },
+  {
+    "id": "S021-F03",
+    "startup_id": "S021",
+    "name": "Lakshay Nagpal",
+    "role_as_reported": "Founder",
+    "current_role_independently_confirmed": false,
+    "professional_background": "Official company page lists BITS alumni status.",
+    "profile_url": null,
+    "source_ids": [
+      "S021-F03-enrichment"
+    ],
+    "reviewed_at": "2026-12-06",
+    "role_source_reviewed_at": "2026-12-06",
+    "background_evidence_status": "source_reported"
+  }
+]

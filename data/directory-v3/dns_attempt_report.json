@@ -1,0 +1,51 @@
+[
+  {
+    "domain": "appsmith.com",
+    "status": "dns_error",
+    "detail": "ECONNREFUSED",
+    "checked_at": "2026-12-06T16:08:29.588Z",
+    "mailbox_status": "not_checked"
+  },
+  {
+    "domain": "razorpay.com",
+    "status": "dns_error",
+    "detail": "ECONNREFUSED",
+    "checked_at": "2026-12-06T16:08:35.606Z",
+    "mailbox_status": "not_checked"
+  },
+  {
+    "domain": "zoko.io",
+    "status": "dns_error",
+    "detail": "ECONNREFUSED",
+    "checked_at": "2026-12-06T16:08:35.609Z",
+    "mailbox_status": "not_checked"
+  },
+  {
+    "domain": "smallcase.com",
+    "status": "dns_error",
+    "detail": "ECONNREFUSED",
+    "checked_at": "2026-12-06T16:08:38.621Z",
+    "mailbox_status": "not_checked"
+  },
+  {
+    "domain": "superkalam.com",
+    "status": "dns_error",
+    "detail": "ECONNREFUSED",
+    "checked_at": "2026-12-06T16:08:42.629Z",
+    "mailbox_status": "not_checked"
+  },
+  {
+    "domain": "drdroid.io",
+    "status": "dns_error",
+    "detail": "ECONNREFUSED",
+    "checked_at": "2026-12-06T16:08:50.642Z",
+    "mailbox_status": "not_checked"
+  },
+  {
+    "domain": "kaagaz.app",
+    "status": "dns_error",
+    "detail": "ECONNREFUSED",
+    "checked_at": "2026-12-06T16:08:50.645Z",
+    "mailbox_status": "not_checked"
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "industries": [
+    "AI",
+    "B2B commerce",
+    "Commerce SaaS",
+    "Creator economy",
+    "Developer tools",
+    "E-commerce",
+    "EdTech",
+    "Enterprise SaaS",
+    "FinTech",
+    "HealthTech",
+    "InsurTech",
+    "Productivity SaaS",
+    "Quick commerce",
+    "WealthTech"
+  ],
+  "roles": [
+    "Frontend Developer",
+    "Backend Developer",
+    "Full Stack Developer",
+    "Mobile Developer",
+    "Data Analyst",
+    "Data Scientist",
+    "Data Engineer",
+    "ML Engineer",
+    "Software Engineer",
+    "QA Engineer"
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "Python",
+    "SQL",
+    "PostgreSQL",
+    "Git",
+    "REST APIs",
+    "Flutter",
+    "Dart",
+    "Machine Learning",
+    "NLP",
+    "Data Analysis",
+    "ETL",
+    "Testing"
+  ],
+  "experience_levels": [
+    "Student",
+    "Graduate",
+    "Entry-level",
+    "Experienced"
+  ],
+  "work_modes": [
+    "Remote",
+    "Hybrid",
+    "On-site",
+    "Flexible"
+  ],
+  "matching_weights": {
+    "technical_product": 35,
+    "role_alignment": 25,
+    "industry_interest": 25,
+    "verified_shared_background": 15
+  },
+  "email_event_statuses": [
+    "draft",
+    "approved",
+    "test_captured",
+    "smtp_accepted",
+    "delivery_confirmed",
+    "failed",
+    "unknown",
+    "attempting",
+    "disabled"
+  ],
+  "email_templates": [
+    {
+      "id": "intro",
+      "subject": "Interest in {company} — {role}",
+      "body": "Hi {first_name},\n\nI am a {candidate_role} interested in {company}. Your work on {sourced_company_fact} caught my attention. My experience with {confirmed_skill_or_project} may be relevant. Would you be open to a brief conversation about possible contributions?\n\nBest,\n{candidate_name}"
+    }
+  ],
+  "constraints": {
+    "test_recipient": "server-side verified self-owned allowlist only",
+    "production_founder_sending": false,
+    "missing_values": "null",
+    "matching_scores": "not hiring probabilities",
+    "hiring_default": "unknown"
+  },
+  "locations": [
+    "Bengaluru",
+    "Chandigarh",
+    "Gurugram",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "role_tag_map": {
+    "Frontend Developer": [
+      "Frontend",
+      "Full-stack",
+      "Developer tools"
+    ],
+    "Backend Developer": [
+      "Backend",
+      "Full-stack",
+      "REST APIs",
+      "DevOps"
+    ],
+    "Full Stack Developer": [
+      "Frontend",
+      "Backend",
+      "Full-stack",
+      "REST APIs"
+    ],
+    "Mobile Developer": [
+      "Mobile",
+      "Full-stack"
+    ],
+    "Data Analyst": [
+      "Data Analysis",
+      "Data Engineering",
+      "Analytics"
+    ],
+    "Data Scientist": [
+      "AI/ML",
+      "Data Analysis",
+      "Data Engineering"
+    ],
+    "Data Engineer": [
+      "Data Engineering",
+      "ETL",
+      "Backend"
+    ],
+    "ML Engineer": [
+      "AI/ML",
+      "NLP",
+      "Data Engineering"
+    ],
+    "Software Engineer": [
+      "Frontend",
+      "Backend",
+      "Full-stack",
+      "Developer tools"
+    ],
+    "QA Engineer": [
+      "Testing",
+      "DevOps",
+      "Developer tools"
+    ]
+  },
+  "skill_tag_map": {
+    "React": [
+      "Frontend",
+      "Full-stack"
+    ],
+    "TypeScript": [
+      "Frontend",
+      "Backend",
+      "Full-stack"
+    ],
+    "JavaScript": [
+      "Frontend",
+      "Full-stack"
+    ],
+    "Node.js": [
+      "Backend",
+      "Full-stack"
+    ],
+    "Python": [
+      "AI/ML",
+      "Backend",
+      "Data Engineering"
+    ],
+    "SQL": [
+      "Data Analysis",
+      "Data Engineering",
+      "Backend"
+    ],
+    "Flutter": [
+      "Mobile"
+    ],
+    "Dart": [
+      "Mobile"
+    ],
+    "Machine Learning": [
+      "AI/ML"
+    ],
+    "NLP": [
+      "NLP",
+      "AI/ML"
+    ],
+    "ETL": [
+      "Data Engineering"
+    ],
+    "REST APIs": [
+      "REST APIs",
+      "Backend"
+    ],
+    "Testing": [
+      "Testing"
+    ]
+  },
+  "career_goals": [
+    "Internship",
+    "Full-time entry-level",
+    "Project collaboration",
+    "Career conversation"
+  ],
+  "email_tones": [
+    "Professional",
+    "Concise",
+    "Friendly professional"
+  ],
+  "contact_discovery_statuses": [
+    "publicly_listed",
+    "inferred",
+    "not_found_in_reviewed_sources"
+  ],
+  "contact_dns_statuses": [
+    "not_checked",
+    "mx_present",
+    "null_mx",
+    "implicit_address_fallback",
+    "no_mail_route_found",
+    "dns_error"
+  ],
+  "contact_mailbox_statuses": [
+    "not_checked",
+    "verified",
+    "rejected",
+    "unknown"
+  ]
+}

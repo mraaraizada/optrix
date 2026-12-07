@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-06",
+  "scope": "Targeted public research; not comprehensive across all founders. Successful individual-contact evidence only; no measured per-founder elapsed time.",
+  "records": [
+    {
+      "founder_id": "S021-F01",
+      "method": "company_job_post",
+      "source_url": "https://www.ycombinator.com/companies/superkalam/jobs/bITeWtf-upsc-research-content-associate-full-time-bangalore-india",
+      "result": "publicly_listed",
+      "source_context": "Founder-attributed job post gives a business email for candidates applying to a specific content position. Normalised explicitly written at/dot notation.",
+      "source_published_at": null,
+      "elapsed_seconds": null
+    },
+    {
+      "founder_id": "S004-F02",
+      "method": "company_blog",
+      "source_url": "https://www.appsmith.com/blog/is-it-worth-joining-an-early-stage-startup",
+      "result": "publicly_listed",
+      "source_context": "Company blog author invites questions about joining early-stage companies.",
+      "source_published_at": "2019",
+      "elapsed_seconds": null
+    },
+    {
+      "founder_id": "S004-F01",
+      "method": "public_recruiting_post",
+      "source_url": "https://news.ycombinator.com/item?id=40846428",
+      "result": "publicly_listed",
+      "source_context": "Public Appsmith recruiting post provides this address for engineering applicants.",
+      "source_published_at": "2024-07",
+      "elapsed_seconds": null
+    },
+    {
+      "founder_id": "S022-F01",
+      "method": "public_recruiting_post",
+      "source_url": "https://news.ycombinator.com/item?id=41129813",
+      "result": "publicly_listed",
+      "source_context": "Public DrDroid recruiting post provides this company email for prospective applicants. Normalised explicit at/dot notation.",
+      "source_published_at": "2024-08",
+      "elapsed_seconds": null
+    },
+    {
+      "founder_id": "S008-F02",
+      "method": "public_professional_discussion",
+      "source_url": "https://news.ycombinator.com/item?id=9249145",
+      "result": "publicly_listed",
+      "source_context": "Historical public Razorpay launch discussion includes an invitation to an engineering applicant to use this company email.",
+      "source_published_at": "2015-03-23",
+      "elapsed_seconds": null
+    }
+  ],
+  "no_guessed_addresses": true,
+  "no_messages_sent": true
+}

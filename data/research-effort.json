@@ -1,0 +1,9 @@
+{
+  "hourlyInr": 300,
+  "directSpendInr": 0,
+  "planningMinutes": [2, 6],
+  "observations": [
+    { "description": "Focused Sarvam AI and Frappe review", "startedAt": "2026-12-06T15:57:35Z", "endedAt": "2026-12-06T15:58:00Z", "companies": 2, "founders": 3, "publishedIndividualFound": 1 },
+    { "description": "Follow-up on Razorpay, BrowserStack, Pixxel and Decentro", "startedAt": "2026-12-06T16:13:14Z", "endedAt": "2026-12-06T16:14:09Z", "companies": 4, "founders": 7, "publishedIndividualFound": 0 }
+  ]
+}

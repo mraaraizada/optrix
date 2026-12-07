@@ -1,0 +1,41 @@
+{
+  "name": "optrix",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["apps/api"],
+  "engines": { "node": ">=22.14 <23" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --configLoader native --host localhost",
+    "dev:api": "npm run dev -w apps/api",
+    "build": "npm run build:api && npm run build:web",
+    "build:web": "vite build --configLoader native",
+    "build:api": "npm run build -w apps/api",
+    "preview": "vite preview --configLoader native",
+    "typecheck": "npm run typecheck -w apps/api",
+    "lint": "eslint src apps/api/src apps/api/test scripts tests",
+    "test": "npm run test -w apps/api",
+    "test:integration": "npm run test:integration -w apps/api",
+    "test:e2e": "node tests/browser.mjs",
+    "db:migrate": "npm run db:migrate -w apps/api",
+    "seed": "npm run seed -w apps/api",
+    "seed:e2e": "npm run seed:e2e -w apps/api",
+    "audit:data": "npm run audit:data -w apps/api",
+    "contacts:dns": "npm run contacts:dns -w apps/api",
+    "contacts:discover": "npm run contacts:discover -w apps/api --",
+    "report:data": "npm run report:data -w apps/api"
+  },
+  "dependencies": {
+    "pdfjs-dist": "5.4.296",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-router-dom": "6.30.6"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "8.73.0",
+    "eslint": "9.39.5",
+    "playwright-core": "1.64.1",
+    "vite": "8.3.5"
+  }
+}

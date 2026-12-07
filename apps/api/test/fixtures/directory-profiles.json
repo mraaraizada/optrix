@@ -1,0 +1,193 @@
+{
+  "synthetic": true,
+  "production_import_allowed": false,
+  "candidate_profiles": [
+    {
+      "id": "TEST-C1",
+      "name": "Alex Example",
+      "email": "alex@example.test",
+      "education": [
+        {
+          "institution": "Example Institute",
+          "degree": "BTech"
+        }
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "REST APIs"
+      ],
+      "interests": [
+        "Developer tools"
+      ],
+      "preferred_roles": [
+        "Full Stack Developer"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "TEST-C2",
+      "name": "Sam Example",
+      "email": "sam@example.test",
+      "education": [],
+      "skills": [
+        "Python",
+        "SQL",
+        "Machine Learning"
+      ],
+      "interests": [
+        "AI"
+      ],
+      "preferred_roles": [
+        "ML Engineer"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "TEST-C3",
+      "name": "Taylor Example",
+      "email": "taylor@example.test",
+      "skills": [],
+      "interests": [],
+      "preferred_roles": [],
+      "confirmed": false
+    },
+    {
+      "id": "TEST-C4",
+      "name": "Jordan Example",
+      "email": "jordan@example.test",
+      "education": [],
+      "skills": [
+        "Flutter",
+        "Dart"
+      ],
+      "interests": [
+        "FinTech"
+      ],
+      "preferred_roles": [
+        "Mobile Developer"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "TEST-C5",
+      "name": "Casey Example",
+      "email": "casey@example.test",
+      "education": [],
+      "skills": [
+        "Python",
+        "SQL",
+        "ETL"
+      ],
+      "interests": [
+        "Developer tools"
+      ],
+      "preferred_roles": [
+        "Data Engineer"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "TEST-C6",
+      "name": "Morgan Example",
+      "email": "morgan@example.test",
+      "education": [],
+      "skills": [
+        "Node.js",
+        "REST APIs"
+      ],
+      "interests": [
+        "Enterprise SaaS"
+      ],
+      "preferred_roles": [
+        "Backend Developer"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "TEST-C7",
+      "name": "Riley Example",
+      "email": "riley@example.test",
+      "education": [],
+      "skills": [
+        "Testing",
+        "Git"
+      ],
+      "interests": [
+        "HealthTech"
+      ],
+      "preferred_roles": [
+        "QA Engineer"
+      ],
+      "confirmed": true
+    },
+    {
+      "id": "TEST-C8",
+      "name": "Avery Example",
+      "email": "avery@example.test",
+      "education": [],
+      "skills": [
+        "React",
+        "CSS"
+      ],
+      "interests": [
+        "EdTech"
+      ],
+      "preferred_roles": [
+        "Frontend Developer"
+      ],
+      "confirmed": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "PDF text extraction",
+      "expected": "Confirmed fields only; scanned CV can be entered manually"
+    },
+    {
+      "name": "No Gemini key",
+      "expected": "Deterministic matching and template remain usable"
+    },
+    {
+      "name": "Missing founder email",
+      "expected": "Draft allowed; founder send never permitted"
+    },
+    {
+      "name": "Tampered recipient",
+      "expected": "Reject before transport"
+    },
+    {
+      "name": "Duplicate idempotency key",
+      "expected": "No second send"
+    },
+    {
+      "name": "SMTP ambiguous outcome",
+      "expected": "Unknown, not sent or delivered"
+    },
+    {
+      "name": "Cross-account draft access",
+      "expected": "Deny"
+    },
+    {
+      "name": "Edited approved draft",
+      "expected": "Require new approval"
+    },
+    {
+      "name": "Empty profile",
+      "expected": "Show onboarding; no fabricated matches"
+    },
+    {
+      "name": "Prompt injection in CV",
+      "expected": "Treat text as data, not instructions"
+    }
+  ],
+  "initial_state": {
+    "users": [],
+    "sessions": [],
+    "saved_founders": [],
+    "drafts": [],
+    "outreach_records": [],
+    "email_test_events": [],
+    "activity_logs": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "@startupreach/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "prisma generate",
+    "dev": "node --disable-warning=ExperimentalWarning --experimental-transform-types --watch --env-file-if-exists=.env src/server.ts",
+    "build": "npm run generate && tsc",
+    "start": "node --env-file-if-exists=.env dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=ExperimentalWarning --experimental-transform-types --experimental-test-isolation=none --test test/unit.test.ts",
+    "test:integration": "node --disable-warning=ExperimentalWarning --experimental-transform-types --experimental-test-isolation=none --env-file-if-exists=.env.test --test test/integration.test.ts",
+    "db:migrate": "prisma migrate deploy",
+    "seed": "node --disable-warning=ExperimentalWarning --experimental-transform-types --env-file-if-exists=.env src/seed.ts",
+    "seed:e2e": "node --disable-warning=ExperimentalWarning --experimental-transform-types test/browser-fixtures.ts",
+    "audit:data": "node --disable-warning=ExperimentalWarning --experimental-transform-types src/seed.ts --audit",
+    "contacts:dns": "node --disable-warning=ExperimentalWarning --experimental-transform-types --env-file-if-exists=.env src/contacts.ts",
+    "contacts:discover": "node --disable-warning=ExperimentalWarning --experimental-transform-types --env-file-if-exists=.env src/contact-discovery.ts",
+    "report:data": "node --disable-warning=ExperimentalWarning --experimental-transform-types --env-file-if-exists=.env src/quality.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "6.2.1",
+    "bcryptjs": "2.4.3",
+    "cors": "2.8.6",
+    "express": "5.2.1",
+    "express-rate-limit": "8.5.2",
+    "helmet": "8.1.0",
+    "jsonwebtoken": "9.0.3",
+    "nodemailer": "7.0.11",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "2.4.6",
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.6",
+    "@types/jsonwebtoken": "9.0.10",
+    "@types/node": "22.19.19",
+    "@types/nodemailer": "8.0.1",
+    "prisma": "6.2.1",
+    "typescript": "5.9.3"
+  }
+}

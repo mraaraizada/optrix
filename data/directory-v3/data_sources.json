@@ -1,0 +1,2188 @@
+[
+  {
+    "id": "S001-company",
+    "entity_type": "startup",
+    "entity_id": "S001",
+    "url": "https://www.sarvam.ai/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S001-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S001-F01",
+    "url": "https://www.sarvam.ai/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S001-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S001-F02",
+    "url": "https://www.sarvam.ai/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S002-company",
+    "entity_type": "startup",
+    "entity_id": "S002",
+    "url": "https://www.healthplix.com/about",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S002-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S002-F01",
+    "url": "https://www.healthplix.com/about",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S003-company",
+    "entity_type": "startup",
+    "entity_id": "S003",
+    "url": "https://story.eka.care/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S003-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S003-F01",
+    "url": "https://story.eka.care/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S003-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S003-F02",
+    "url": "https://story.eka.care/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S004-company",
+    "entity_type": "startup",
+    "entity_id": "S004",
+    "url": "https://www.appsmith.com/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S004-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S004-F01",
+    "url": "https://www.appsmith.com/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S004-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S004-F02",
+    "url": "https://www.appsmith.com/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S004-F03-source",
+    "entity_type": "founder",
+    "entity_id": "S004-F03",
+    "url": "https://www.appsmith.com/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S005-company",
+    "entity_type": "startup",
+    "entity_id": "S005",
+    "url": "https://frappe.io/about",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S005-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S005-F01",
+    "url": "https://frappe.io/about",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S006-company",
+    "entity_type": "startup",
+    "entity_id": "S006",
+    "url": "https://www.ycombinator.com/companies/meesho",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S006-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S006-F01",
+    "url": "https://www.ycombinator.com/companies/meesho",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S006-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S006-F02",
+    "url": "https://www.ycombinator.com/companies/meesho",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S007-company",
+    "entity_type": "startup",
+    "entity_id": "S007",
+    "url": "https://www.ycombinator.com/companies/zepto/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S007-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S007-F01",
+    "url": "https://www.ycombinator.com/companies/zepto/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S007-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S007-F02",
+    "url": "https://www.ycombinator.com/companies/zepto/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S008-company",
+    "entity_type": "startup",
+    "entity_id": "S008",
+    "url": "https://www.ycombinator.com/companies/razorpay",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S008-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S008-F01",
+    "url": "https://www.ycombinator.com/companies/razorpay",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S008-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S008-F02",
+    "url": "https://www.ycombinator.com/companies/razorpay",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S009-company",
+    "entity_type": "startup",
+    "entity_id": "S009",
+    "url": "https://www.ycombinator.com/companies/cashfree-payments",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S009-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S009-F01",
+    "url": "https://www.ycombinator.com/companies/cashfree-payments",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S009-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S009-F02",
+    "url": "https://www.ycombinator.com/companies/cashfree-payments",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S010-company",
+    "entity_type": "startup",
+    "entity_id": "S010",
+    "url": "https://www.ycombinator.com/companies/kosh",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S010-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S010-F01",
+    "url": "https://www.ycombinator.com/companies/kosh",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S010-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S010-F02",
+    "url": "https://www.ycombinator.com/companies/kosh",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S011-company",
+    "entity_type": "startup",
+    "entity_id": "S011",
+    "url": "https://www.ycombinator.com/companies/gromo",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S011-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S011-F01",
+    "url": "https://www.ycombinator.com/companies/gromo",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S011-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S011-F02",
+    "url": "https://www.ycombinator.com/companies/gromo",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S012-company",
+    "entity_type": "startup",
+    "entity_id": "S012",
+    "url": "https://www.ycombinator.com/companies/edurev",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S012-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S012-F01",
+    "url": "https://www.ycombinator.com/companies/edurev",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S012-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S012-F02",
+    "url": "https://www.ycombinator.com/companies/edurev",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S013-company",
+    "entity_type": "startup",
+    "entity_id": "S013",
+    "url": "https://www.ycombinator.com/companies/zoko",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S013-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S013-F01",
+    "url": "https://www.ycombinator.com/companies/zoko",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S014-company",
+    "entity_type": "startup",
+    "entity_id": "S014",
+    "url": "https://www.ycombinator.com/companies/tagmango",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S014-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S014-F01",
+    "url": "https://www.ycombinator.com/companies/tagmango",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S014-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S014-F02",
+    "url": "https://www.ycombinator.com/companies/tagmango",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S015-company",
+    "entity_type": "startup",
+    "entity_id": "S015",
+    "url": "https://udaan.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S015-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S015-F01",
+    "url": "https://udaan.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S015-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S015-F02",
+    "url": "https://udaan.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S015-F03-source",
+    "entity_type": "founder",
+    "entity_id": "S015-F03",
+    "url": "https://udaan.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S016-company",
+    "entity_type": "startup",
+    "entity_id": "S016",
+    "url": "https://www.smallcase.com/about",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S016-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S016-F01",
+    "url": "https://inc42.com/company/smallcase/people/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S016-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S016-F02",
+    "url": "https://inc42.com/company/smallcase/people/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S016-F03-source",
+    "entity_type": "founder",
+    "entity_id": "S016-F03",
+    "url": "https://inc42.com/company/smallcase/people/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S017-company",
+    "entity_type": "startup",
+    "entity_id": "S017",
+    "url": "https://www.ycombinator.com/companies/okcredit/jobs",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S017-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S017-F01",
+    "url": "https://www.ycombinator.com/companies/okcredit/jobs",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S017-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S017-F02",
+    "url": "https://www.ycombinator.com/companies/okcredit/jobs",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S017-F03-source",
+    "entity_type": "founder",
+    "entity_id": "S017-F03",
+    "url": "https://www.ycombinator.com/companies/okcredit/jobs",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S018-company",
+    "entity_type": "startup",
+    "entity_id": "S018",
+    "url": "https://www.ycombinator.com/companies/bimaplan",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S018-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S018-F01",
+    "url": "https://www.ycombinator.com/companies/bimaplan",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S019-company",
+    "entity_type": "startup",
+    "entity_id": "S019",
+    "url": "https://www.ycombinator.com/companies/cashbook",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S019-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S019-F01",
+    "url": "https://www.ycombinator.com/companies/cashbook",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S019-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S019-F02",
+    "url": "https://www.ycombinator.com/companies/cashbook",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S020-company",
+    "entity_type": "startup",
+    "entity_id": "S020",
+    "url": "https://www.ycombinator.com/companies/kaagaz",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "description",
+      "location_if_present"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S020-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S020-F01",
+    "url": "https://www.ycombinator.com/companies/kaagaz",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S020-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S020-F02",
+    "url": "https://www.ycombinator.com/companies/kaagaz",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S020-F03-source",
+    "entity_type": "founder",
+    "entity_id": "S020-F03",
+    "url": "https://www.ycombinator.com/companies/kaagaz",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S013-shared-source",
+    "entity_type": "contact",
+    "entity_id": "S013-shared",
+    "url": "https://www.ycombinator.com/companies/zoko",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "contact_type"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S016-shared-source",
+    "entity_type": "contact",
+    "entity_id": "S016-shared",
+    "url": "https://www.smallcase.com/about",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "contact_type"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S004-supplement",
+    "entity_type": "startup",
+    "entity_id": "S004",
+    "url": "https://www.appsmith.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "description"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S008-supplement",
+    "entity_type": "startup",
+    "entity_id": "S008",
+    "url": "https://razorpay.com/about/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S016-supplement",
+    "entity_type": "startup",
+    "entity_id": "S016",
+    "url": "https://asvf.in/portfolio/smallcase/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "founding_team_partial"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S009-supplement",
+    "entity_type": "startup",
+    "entity_id": "S009",
+    "url": "https://www.ycombinator.com/founders/reeju-datta",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "founder_background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S021-company",
+    "entity_type": "startup",
+    "entity_id": "S021",
+    "url": "https://www.ycombinator.com/companies/superkalam",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S021-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S021-F01",
+    "url": "https://www.ycombinator.com/companies/superkalam",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S021-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S021-F02",
+    "url": "https://www.ycombinator.com/companies/superkalam",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S022-company",
+    "entity_type": "startup",
+    "entity_id": "S022",
+    "url": "https://www.ycombinator.com/companies/drdroid",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S022-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S022-F01",
+    "url": "https://www.ycombinator.com/companies/drdroid",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S022-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S022-F02",
+    "url": "https://www.ycombinator.com/companies/drdroid",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S023-company",
+    "entity_type": "startup",
+    "entity_id": "S023",
+    "url": "https://www.ycombinator.com/companies/decentro",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S023-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S023-F01",
+    "url": "https://www.ycombinator.com/companies/decentro",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S024-company",
+    "entity_type": "startup",
+    "entity_id": "S024",
+    "url": "https://www.ycombinator.com/companies/retape",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S024-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S024-F01",
+    "url": "https://www.ycombinator.com/companies/retape",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S024-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S024-F02",
+    "url": "https://www.ycombinator.com/companies/retape",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S024-F03-source",
+    "entity_type": "founder",
+    "entity_id": "S024-F03",
+    "url": "https://www.ycombinator.com/companies/retape",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S025-company",
+    "entity_type": "startup",
+    "entity_id": "S025",
+    "url": "https://www.ycombinator.com/companies/fampay",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S025-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S025-F01",
+    "url": "https://www.ycombinator.com/companies/fampay",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S025-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S025-F02",
+    "url": "https://www.ycombinator.com/companies/fampay",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S026-company",
+    "entity_type": "startup",
+    "entity_id": "S026",
+    "url": "https://www.ycombinator.com/companies/redapto",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S026-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S026-F01",
+    "url": "https://www.ycombinator.com/companies/redapto",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S027-company",
+    "entity_type": "startup",
+    "entity_id": "S027",
+    "url": "https://www.ycombinator.com/companies/ressl-ai",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S027-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S027-F01",
+    "url": "https://www.ycombinator.com/companies/ressl-ai",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S027-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S027-F02",
+    "url": "https://www.ycombinator.com/companies/ressl-ai",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S028-company",
+    "entity_type": "startup",
+    "entity_id": "S028",
+    "url": "https://www.ycombinator.com/companies/heysol",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S028-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S028-F01",
+    "url": "https://www.ycombinator.com/companies/heysol",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S028-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S028-F02",
+    "url": "https://www.ycombinator.com/companies/heysol",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S028-F03-source",
+    "entity_type": "founder",
+    "entity_id": "S028-F03",
+    "url": "https://www.ycombinator.com/companies/heysol",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S029-company",
+    "entity_type": "startup",
+    "entity_id": "S029",
+    "url": "https://www.ycombinator.com/companies/slidely-ai",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S029-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S029-F01",
+    "url": "https://www.ycombinator.com/companies/slidely-ai",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S029-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S029-F02",
+    "url": "https://www.ycombinator.com/companies/slidely-ai",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S030-company",
+    "entity_type": "startup",
+    "entity_id": "S030",
+    "url": "https://www.ycombinator.com/companies/mysivi",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "website_url",
+      "description",
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S030-F01-source",
+    "entity_type": "founder",
+    "entity_id": "S030-F01",
+    "url": "https://www.ycombinator.com/companies/mysivi",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S030-F02-source",
+    "entity_type": "founder",
+    "entity_id": "S030-F02",
+    "url": "https://www.ycombinator.com/companies/mysivi",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S030-F03-source",
+    "entity_type": "founder",
+    "entity_id": "S030-F03",
+    "url": "https://www.ycombinator.com/companies/mysivi",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "background"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S022-shared-source",
+    "entity_type": "contact",
+    "entity_id": "S022-shared",
+    "url": "https://www.ycombinator.com/companies/drdroid",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "contact_type"
+    ],
+    "status": "source_reported",
+    "source_type": "original_source_record",
+    "evidence_summary": null,
+    "published_at": null
+  },
+  {
+    "id": "S003-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S003-F01",
+    "url": "https://story.eka.care/eka-for-patients",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "company_press_coverage",
+    "evidence_summary": "Previously helped establish GoIbibo; subsequently founded Eka Care.",
+    "published_at": "2022-07-19"
+  },
+  {
+    "id": "S003-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S003-F02",
+    "url": "https://story.eka.care/eka-for-patients",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "company_press_coverage",
+    "evidence_summary": "Previously helped establish GoIbibo; subsequently co-founded Eka Care.",
+    "published_at": "2022-07-19"
+  },
+  {
+    "id": "S004-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S004-F01",
+    "url": "https://community.appsmith.com/a/abhisheknayak",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background",
+      "profile_url"
+    ],
+    "status": "source_reported",
+    "source_type": "company_community_profile",
+    "evidence_summary": "Previously co-founded Bicycle AI and Wise Mobile Technology and served as director of product at Ezetap.",
+    "published_at": null
+  },
+  {
+    "id": "S004-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S004-F02",
+    "url": "https://sacra.com/research/abhishek-nayak-appsmith-open-source-internal-tools/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "founder_interview",
+    "evidence_summary": "Backend engineering experience at CureFit; previously built internal software and co-founded two ventures with Abhishek Nayak.",
+    "published_at": null
+  },
+  {
+    "id": "S004-F03-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S004-F03",
+    "url": "https://www.accel.com/news/supporting-engineers-app-development-our-investment-in-appsmith",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "investor_profile",
+    "evidence_summary": "Investor profile describes prior entrepreneurial experience and familiarity with internal software tools.",
+    "published_at": null
+  },
+  {
+    "id": "S005-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S005-F01",
+    "url": "https://frappe.io/about/Rushabh%20Mehta",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background",
+      "profile_url"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Studied production and industrial engineering; began developing the Frappe framework and ERP software in 2005.",
+    "published_at": null
+  },
+  {
+    "id": "S006-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S006-F01",
+    "url": "https://www.ycombinator.com/companies/meesho",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "founder_directory_interview",
+    "evidence_summary": "Studied engineering at IIT Delhi and previously worked at ITC and InMobi.",
+    "published_at": null
+  },
+  {
+    "id": "S006-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S006-F02",
+    "url": "https://www.ycombinator.com/companies/meesho",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "founder_directory_interview",
+    "evidence_summary": "Studied engineering at IIT Delhi and worked on camera technology at Sony in Japan.",
+    "published_at": null
+  },
+  {
+    "id": "S007-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S007-F01",
+    "url": "https://www.ycombinator.com/companies/zepto/jobs/fuc4yXC-founding-product-designer",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "company_job_post_historical",
+    "evidence_summary": "Attended Stanford University and left before graduating to build Zepto.",
+    "published_at": null
+  },
+  {
+    "id": "S007-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S007-F02",
+    "url": "https://www.ycombinator.com/companies/zepto/jobs/fuc4yXC-founding-product-designer",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "company_job_post_historical",
+    "evidence_summary": "Attended Stanford University and left before graduating to build Zepto.",
+    "published_at": null
+  },
+  {
+    "id": "S009-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S009-F01",
+    "url": "https://www.cashfree.com/news-room/cashfree-payments-launches-vendor-payments-to-empower-businesses-to-streamline-purchase-to-pay-cycle/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "company_press_release",
+    "evidence_summary": "Alumnus of IIIT Hyderabad.",
+    "published_at": null
+  },
+  {
+    "id": "S009-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S009-F02",
+    "url": "https://www.cashfree.com/news-room/cashfree-payments-launches-vendor-payments-to-empower-businesses-to-streamline-purchase-to-pay-cycle/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "company_press_release",
+    "evidence_summary": "Graduated from IIT Kharagpur.",
+    "published_at": null
+  },
+  {
+    "id": "S012-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S012-F01",
+    "url": "https://foundertrace.com/companies/edurev/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "secondary_directory",
+    "evidence_summary": "Secondary directory reports study of information technology at Panjab University and prior roles at uTrade Solutions and Solutions for Schools.",
+    "published_at": "2026-11-23"
+  },
+  {
+    "id": "S012-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S012-F02",
+    "url": "https://foundertrace.com/companies/edurev/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "secondary_directory",
+    "evidence_summary": "Secondary directory reports study at Panjab University and prior backend/operations and product roles at uTrade Solutions and Solutions for Schools.",
+    "published_at": "2026-11-23"
+  },
+  {
+    "id": "S015-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S015-F01",
+    "url": "https://udaan.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Led technology at Flipkart; studied electrical engineering at IIT Kharagpur.",
+    "published_at": null
+  },
+  {
+    "id": "S015-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S015-F02",
+    "url": "https://udaan.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Former Flipkart president of operations; helped build Ekart; studied civil engineering at IIT Delhi.",
+    "published_at": null
+  },
+  {
+    "id": "S015-F03-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S015-F03",
+    "url": "https://udaan.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Former senior Flipkart executive before co-founding udaan.",
+    "published_at": null
+  },
+  {
+    "id": "S017-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S017-F02",
+    "url": "https://www.iitk.ac.in/dora/profile/Mr-Harsh-Pokharna",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background",
+      "profile_url"
+    ],
+    "status": "source_reported",
+    "source_type": "university_alumni_profile",
+    "evidence_summary": "Mechanical engineering graduate of IIT Kanpur; previously associated with Intel, Flipkart and JioMoney.",
+    "published_at": "2022-02-09"
+  },
+  {
+    "id": "S017-F03-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S017-F03",
+    "url": "https://iitk.ac.in/dora/profile/Mr-Aditya-Prasad",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background",
+      "profile_url"
+    ],
+    "status": "source_reported",
+    "source_type": "university_alumni_profile",
+    "evidence_summary": "Materials science and engineering graduate of IIT Kanpur; previously worked in product and Android architecture at JioMoney and data science at Fuzzy Logix.",
+    "published_at": "2022-02-09"
+  },
+  {
+    "id": "S019-F01-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S019-F01",
+    "url": "https://foundertrace.com/founders/vivek-kumar-cashbook/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "secondary_directory",
+    "evidence_summary": "Secondary directory reports study at IIM Indore.",
+    "published_at": "2026-11-23"
+  },
+  {
+    "id": "S019-F02-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S019-F02",
+    "url": "https://foundertrace.com/founders/ashutosh-pathak/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "secondary_directory",
+    "evidence_summary": "Secondary directory reports computer science studies at IIT Delhi and software development at VMock before co-founding an earlier venture.",
+    "published_at": "2026-11-23"
+  },
+  {
+    "id": "S017-F01-identity-review",
+    "entity_type": "founder",
+    "entity_id": "S017-F01",
+    "url": "https://iitk.ac.in/dora/profile/Mr-Aditya-Prasad",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "research_note"
+    ],
+    "status": "source_reported",
+    "source_type": "university_alumni_profile",
+    "evidence_summary": "Alumni profile calls the third founder Gaurav Kanvar; original dataset lists Gaurav Kumar. Identity needs reconciliation.",
+    "published_at": "2022-02-09"
+  },
+  {
+    "id": "S007-enrichment",
+    "entity_type": "startup",
+    "entity_id": "S007",
+    "url": "https://www.ycombinator.com/companies/zepto",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "website_url"
+    ],
+    "status": "source_reported",
+    "source_type": "company_directory",
+    "evidence_summary": "YC lists this company website.",
+    "published_at": null
+  },
+  {
+    "id": "S007-location-review",
+    "entity_type": "startup",
+    "entity_id": "S007",
+    "url": "https://www.ycombinator.com/companies/location/india",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "company_directory",
+    "evidence_summary": "YC India directory lists Mumbai.",
+    "published_at": null
+  },
+  {
+    "id": "S011-enrichment",
+    "entity_type": "startup",
+    "entity_id": "S011",
+    "url": "https://www.ycombinator.com/companies/gromo/jobs",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "website_url",
+      "careers_url"
+    ],
+    "status": "source_reported",
+    "source_type": "company_directory",
+    "evidence_summary": "YC company jobs page provides website and career listing.",
+    "published_at": null
+  },
+  {
+    "id": "S005-enrichment",
+    "entity_type": "startup",
+    "entity_id": "S005",
+    "url": "https://frappe.io/about/Rushabh%20Mehta",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "stage"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Founder bio confirms history; company stage remains unknown.",
+    "published_at": null
+  },
+  {
+    "id": "S006-enrichment",
+    "entity_type": "startup",
+    "entity_id": "S006",
+    "url": "https://www.ycombinator.com/blog/meesho-goes-public/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "stage"
+    ],
+    "status": "source_reported",
+    "source_type": "investor_announcement",
+    "evidence_summary": "YC announced public listing on 10 December 2025.",
+    "published_at": "2025-12-10"
+  },
+  {
+    "id": "S015-enrichment",
+    "entity_type": "startup",
+    "entity_id": "S015",
+    "url": "https://udaan.com/about-us",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "city"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Company states Bengaluru headquarters.",
+    "published_at": null
+  },
+  {
+    "id": "S021-enrichment",
+    "entity_type": "startup",
+    "entity_id": "S021",
+    "url": "https://www.ycombinator.com/companies/superkalam/jobs/Umo6XZ4-mobile-engineer-react-native-internship",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "careers_url"
+    ],
+    "status": "source_reported",
+    "source_type": "company_directory",
+    "evidence_summary": "YC job listing provides company careers path; vacancy status remains unknown until independently rechecked.",
+    "published_at": null
+  },
+  {
+    "id": "S004-F01-role-review",
+    "entity_type": "founder",
+    "entity_id": "S004-F01",
+    "url": "https://www.appsmith.com/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Source lists role as Co-founder & CEO. Current role not independently certified.",
+    "published_at": null
+  },
+  {
+    "id": "S004-F02-role-review",
+    "entity_type": "founder",
+    "entity_id": "S004-F02",
+    "url": "https://www.appsmith.com/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Source lists role as Co-founder & CTO. Current role not independently certified.",
+    "published_at": null
+  },
+  {
+    "id": "S004-F03-role-review",
+    "entity_type": "founder",
+    "entity_id": "S004-F03",
+    "url": "https://www.appsmith.com/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Source lists role as Co-founder & CPO. Current role not independently certified.",
+    "published_at": null
+  },
+  {
+    "id": "S009-F01-role-review",
+    "entity_type": "founder",
+    "entity_id": "S009-F01",
+    "url": "https://www.cashfree.com/about-us/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Source lists role as Co-founder & CEO. Current role not independently certified.",
+    "published_at": null
+  },
+  {
+    "id": "S009-F02-role-review",
+    "entity_type": "founder",
+    "entity_id": "S009-F02",
+    "url": "https://www.cashfree.com/about-us/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Source lists role as Co-founder. Current role not independently certified.",
+    "published_at": null
+  },
+  {
+    "id": "S003-F01-role-review",
+    "entity_type": "founder",
+    "entity_id": "S003-F01",
+    "url": "https://www.eka.care/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Source lists role as Founder & CEO. Current role not independently certified.",
+    "published_at": null
+  },
+  {
+    "id": "S003-F02-role-review",
+    "entity_type": "founder",
+    "entity_id": "S003-F02",
+    "url": "https://www.eka.care/team",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "role_as_reported"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Source lists role as Co-founder & COO. Current role not independently certified.",
+    "published_at": null
+  },
+  {
+    "id": "S021-F03-enrichment",
+    "entity_type": "founder",
+    "entity_id": "S021-F03",
+    "url": "https://superkalam.com/",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "name",
+      "role_as_reported",
+      "professional_background"
+    ],
+    "status": "source_reported",
+    "source_type": "first_party",
+    "evidence_summary": "Official team page names Lakshay Nagpal as founder and BITS alumnus.",
+    "published_at": null
+  },
+  {
+    "id": "S021-F01-contact-public-evidence",
+    "entity_type": "contact",
+    "entity_id": "S021-F01-contact",
+    "url": "https://www.ycombinator.com/companies/superkalam/jobs/bITeWtf-upsc-research-content-associate-full-time-bangalore-india",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "discovery_status"
+    ],
+    "status": "source_reported",
+    "source_type": "company_job_post",
+    "evidence_summary": "Founder-attributed job post gives a business email for candidates applying to a specific content position. Normalised explicitly written at/dot notation.",
+    "published_at": null
+  },
+  {
+    "id": "S004-F02-contact-public-evidence",
+    "entity_type": "contact",
+    "entity_id": "S004-F02-contact",
+    "url": "https://www.appsmith.com/blog/is-it-worth-joining-an-early-stage-startup",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "discovery_status"
+    ],
+    "status": "source_reported",
+    "source_type": "company_blog",
+    "evidence_summary": "Company blog author invites questions about joining early-stage companies.",
+    "published_at": "2019"
+  },
+  {
+    "id": "S004-F01-contact-public-evidence",
+    "entity_type": "contact",
+    "entity_id": "S004-F01-contact",
+    "url": "https://news.ycombinator.com/item?id=40846428",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "discovery_status"
+    ],
+    "status": "source_reported",
+    "source_type": "public_recruiting_post",
+    "evidence_summary": "Public Appsmith recruiting post provides this address for engineering applicants.",
+    "published_at": "2024-07"
+  },
+  {
+    "id": "S022-F01-contact-public-evidence",
+    "entity_type": "contact",
+    "entity_id": "S022-F01-contact",
+    "url": "https://news.ycombinator.com/item?id=41129813",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "discovery_status"
+    ],
+    "status": "source_reported",
+    "source_type": "public_recruiting_post",
+    "evidence_summary": "Public DrDroid recruiting post provides this company email for prospective applicants. Normalised explicit at/dot notation.",
+    "published_at": "2024-08"
+  },
+  {
+    "id": "S008-F02-contact-public-evidence",
+    "entity_type": "contact",
+    "entity_id": "S008-F02-contact",
+    "url": "https://news.ycombinator.com/item?id=9249145",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "discovery_status"
+    ],
+    "status": "source_reported",
+    "source_type": "public_professional_discussion",
+    "evidence_summary": "Historical public Razorpay launch discussion includes an invitation to an engineering applicant to use this company email.",
+    "published_at": "2015-03-23"
+  },
+  {
+    "id": "S020-careers-public-evidence",
+    "entity_type": "contact",
+    "entity_id": "S020-careers",
+    "url": "https://kaagaz.app/joinus",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "contact_type"
+    ],
+    "status": "source_reported",
+    "source_type": "company_careers_page",
+    "evidence_summary": "Company recruiting page lists shared application inbox.",
+    "published_at": null
+  },
+  {
+    "id": "S021-careers-public-evidence",
+    "entity_type": "contact",
+    "entity_id": "S021-careers",
+    "url": "https://www.ycombinator.com/companies/superkalam/jobs/Umo6XZ4-mobile-engineer-react-native-internship",
+    "accessed_at": "2026-12-06",
+    "fields": [
+      "email",
+      "contact_type"
+    ],
+    "status": "source_reported",
+    "source_type": "company_careers_page",
+    "evidence_summary": "Company job post provides shared career-interest inbox.",
+    "published_at": null
+  }
+]
